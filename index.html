@@ -359,7 +359,7 @@ body.details-open .app{padding-bottom:28px}
 <div id="wtPublicStatus" class="status" aria-live="polite"></div><div class="row" style="flex-wrap:wrap;margin-top:10px"><button class="btn small" id="wtPublicMyPage">View my public page</button><button class="btn small" id="wtPublicCopyLink">Copy my profile link</button></div>
 </div></section>
 <section id="page-account" class="hidden wt-account-page">
-<div class="wt-account-heading"><div><span class="wt-account-eyebrow">WATCH TIME · ACCOUNT CENTER</span><h2>My Account</h2><p class="hint">Your identity, privacy and data — all in one place.</p></div><span class="wt-account-version">v1.77</span></div>
+<div class="wt-account-heading"><div><span class="wt-account-eyebrow">WATCH TIME · ACCOUNT CENTER</span><h2>My Account</h2><p class="hint">Your identity, privacy and data — all in one place.</p></div><span class="wt-account-version">v1.78</span></div>
 <div class="wt-account-hero"><div id="wtAccountBanner" class="wt-account-banner" aria-label="Profile banner"></div><div class="wt-account-hero-main"><div id="avatarButton" class="avatar-button" aria-label="Profile avatar"><img id="accountAvatar" alt="" hidden><span id="avatarPlaceholder">👤</span></div><input id="avatarFile" type="file" accept="image/*" hidden><div class="wt-account-person"><span class="wt-account-eyebrow">YOUR IDENTITY</span><h3 id="accountDisplayName">Your profile</h3><p class="hint" id="accountSubtitle">Personal profile</p><span id="wtAccountStatusChip" class="wt-account-chip">Local mode</span></div></div><div class="wt-account-hero-actions"><button class="btn primary" id="createAccountBtn">Create account</button><div id="accountAuthActions" class="row" style="flex-wrap:wrap"><button class="btn" id="signInBtn">Sign in</button><button class="btn" id="signOutBtn" hidden>Sign out</button></div></div><p class="hint" id="accountPrivacyHint">Your account data stays yours.</p><div id="accountAuthStatus" class="status" role="status" aria-live="polite"></div></div>
 <div class="wt-account-overview"><div class="wt-account-summary"><span class="wt-account-icon">☁</span><div><strong>Cloud connection</strong><small id="wtAccountCloudLabel">Check your account status</small></div><span id="wtAccountCloudDot" class="wt-account-cloud-dot"></span></div><div class="wt-account-summary"><span class="wt-account-icon">▣</span><div><strong>My collection</strong><small id="wtAccountLibraryLabel">0 titles saved</small></div></div><div class="wt-account-summary"><span class="wt-account-icon">🏆</span><div><strong>Achievements</strong><small>Customize your viewing identity</small></div><button type="button" class="btn small" id="wtAccountOpenProfile">View</button></div></div>
 <div class="wt-account-section-title"><h3>Personal & Security</h3><span>Manage your identity</span></div>
@@ -1255,7 +1255,7 @@ $('#hideJourneyPicks')?.addEventListener('click',()=>$('#journeyPicks').classLis
 $$('[data-journey-type]').forEach(b=>b.addEventListener('click',()=>{$$('[data-journey-type]').forEach(x=>x.classList.toggle('active',x===b));loadJourneyPicks(b.dataset.journeyType)}));
 syncWelcomeVisibility();
 if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(()=>{});
-const WT_APP_VERSION='1.77';
+const WT_APP_VERSION='1.78';
 const WT_UPDATE_DISMISSED='wt_update_dismissed_target_v1';
 let wtAvailableVersion='';
 function wtVersionParts(version){
