@@ -1,185 +1,473 @@
 {
-  "updated_at": "2026-12-10T22:47:07Z",
+  "updated_at": "2026-12-11T15:08:35Z",
   "items": [
     {
-      "title": "Streaming Ratings: ‘Hunting Wives’ Shoots Back Onto Charts With Season 2 Premiere",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/streaming-ratings-nov-23-29-2026-1236774375/",
+      "title": "The Year in Hollywood: 26 of THR’s Best Stories of 2026",
+      "link": "https://www.hollywoodreporter.com/lists/2026-year-hollywood-best-stories/",
       "source": "The Hollywood Reporter",
-      "published": "2026-12-10T22:42:28Z",
-      "summary": "'Percy Jackson and the Olympians' also scores a series best in Thanksgiving week.",
+      "published": "2026-12-11T15:00:00Z",
+      "summary": "From bombshell investigations and revealing profiles to the behind-the-scenes drama of the industry’s biggest shake-ups, a selection of the work we’re most proud of this year.",
       "category": "movies",
       "image": ""
     },
     {
-      "title": "Oprah Winfrey, Jennifer Lopez and Noah Wyle Toast Brunello Cucinelli at Chateau Marmont Dinner",
-      "link": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/oprah-winfrey-jennifer-lopez-brunello-cucinelli-dinner-1236773690/",
+      "title": "The Best TV Performances of 2026",
+      "link": "https://www.hollywoodreporter.com/lists/best-tv-performances-2026/",
       "source": "The Hollywood Reporter",
-      "published": "2026-12-10T22:16:11Z",
-      "summary": "Camilla and Carolina Cucinelli, CEO Riccardo Stefanelli and president and CEO of North America Massimo Caronna welcomed Hollywood stars (and Brunello Cucinelli fans) to celebrate a milestone year.",
+      "published": "2026-12-11T14:15:00Z",
+      "summary": "THR’s TV critics celebrate their favorite small-screen turns of the year, including an ‘SNL’ standout, a pair of remarkable real-life portrayals and the MVP of a top-notch juvenile ensemble.",
       "category": "movies",
       "image": ""
     },
     {
-      "title": "Actor Kelsey Grammer Says Financially Struggling Americans Should “Move” or “Get a Second Job”",
-      "link": "https://www.hollywoodreporter.com/news/general-news/kelsey-grammer-move-second-job-struggling-americans-1236774326/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-10T22:15:44Z",
-      "summary": "\"Find some other place to go,\" the Emmy winner said on 'Jesse Watters Primetime.'",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Sydney Sweeney, Belmont Cameli’s ‘Hollow’ Lands 2028 Release From Sony",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/hollow-sydney-sweeney-belmont-cameli-galitzine-release-sony-1236774329/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-10T22:12:18Z",
-      "summary": "Nicholas Galitzine also stars in Lindsey Anderson Beer's feature that adapts her novel reimagining of 'The Legend of Sleepy Hollow.'",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Skydance’s Warner Bros. TV Sets Org Chart, Combines Some Functions With CBS Studios",
-      "link": "https://www.hollywoodreporter.com/business/business-news/skydances-warner-bros-tv-studio-org-chart-1236774295/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-10T22:03:21Z",
-      "summary": "Several WBTV executives will depart after the restructuring.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Warner Bros. TV, CBS Studios Reveal New Organizational Structures and Shared Hubs in Several Departments",
-      "link": "https://variety.com/2026/tv/news/warner-bros-tv-cbs-studios-new-exec-structure-shared-hubs-1236971747/",
+      "title": "‘You Have to Direct Me Someday’: Sebastian Stan and Olivia Wilde on ‘The Invite,’ Feeling Trapped by Your Looks and Why Controversy Is ‘Almost a Compliment’",
+      "link": "https://variety.com/2026/film/features/olivia-wilde-sebastian-stan-the-invite-fjord-directing-1236966546/",
       "source": "Variety",
-      "published": "2026-12-10T22:00:00Z",
-      "summary": "Warner Bros. TV Studios — the recently merged Warner Bros. TV Group and Paramount TV Studios, now jointly run by presidents Channing Dungey and Matt Thunell — and CBS Studios have unveiled their organizational structures in this new Skydance Television era. As part of Thursday’s announcement, the two studios also announced that several departments will […]",
+      "published": "2026-12-11T14:00:00Z",
+      "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4 p.m. ET. Never forget that we have Josh Schwartz to thank for the formidable careers of Olivia Wilde and Sebastian Stan. She […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Olivia-Wilde-Sebastian-Stan-Actors-on-Actors-2.jpg"
+    },
+    {
+      "title": "Former Lionsgate Exec Susan Hummel Joins Elevation Pictures as Distribution Head (Exclusive)",
+      "link": "https://www.hollywoodreporter.com/business/business-news/susan-hummel-joins-elevation-pictures-1236774742/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-11T14:00:00Z",
+      "summary": "Hummel will drive post-theatrical distribution strategy under president Noah Segal at the indie Canadian banner with key backing from Teddy Schwarzman’s Black Bear.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "‘Witch on the Holy Night’ Debuts English Dub Trailer Featuring ‘Demon Slayer’ Star Abby Trott",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/witch-on-the-holy-night-english-dub-trailer-1236774659/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-11T14:00:00Z",
+      "summary": "Produced by ufotable, the studio behind ‘Demon Slayer,’ the anime feature will be released in U.S. theaters by Sony Pictures Entertainment and Crunchyroll on Jan. 29.",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "‘Killing Castro’ Review: Al Pacino Leads Efforts to Eliminate the Cuban Leader in a Persuasive Thriller",
+      "link": "https://variety.com/2026/film/reviews/killing-castro-review-al-pacino-1236972252/",
+      "source": "Variety",
+      "published": "2026-12-11T13:47:54Z",
+      "summary": "Of course, they don’t actually eliminate Fidel Castro in “Killing Castro” — after all, this is not a Quentin Tarantino fabrication — but, then again, they didn’t assassinate Charles de Gaulle in “The Day of the Jackal,” either. Director Eif Rivera’s fanciful fact-based thriller isn’t quite in the same league as Fred Zinnemann’s crackerjack 1973 […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/large_Killing_Castro-Clean-16x9-01.jpg"
+    },
+    {
+      "title": "‘La Gradiva’ Leads Nominations for France’s Lumière Awards",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/la-gradiva-leads-nominations-for-frances-lumiere-awards-1236774776/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-11T13:45:36Z",
+      "summary": "Marine Atlan’s debut feature, about French teens on a school trip to Italy, continues its awards season hot streak with nominations including best director and best first film in France’s answer to the Golden Globes.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Kurdistan Film Commission Seeks International Creator to Lead First Premium Kurdish Drama Series",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/kurdistan-series-initiative-launch-original-ip-global-market-1236771898/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-11T13:15:00Z",
+      "summary": "Founder Bavi Yassin discusses a development-stage initiative for a flagship drama, a writers' room and a 2027 familiarization tour for studio executives.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "MrBeast Sparks Backlash in Italy for Filming ‘Beast Games’ in Rome’s Colosseum",
+      "link": "https://variety.com/2026/digital/global/mrbeast-backlash-beast-games-rome-colosseum-1236972324/",
+      "source": "Variety",
+      "published": "2026-12-11T13:10:39Z",
+      "summary": "MrBeast has sparked backlash in Rome for renting the Colosseum for “Beast Games” Season 3. The world’s most popular YouTuber, whose real name is Jimmy Donaldson, prompted controversy after his company Momentum Showdowns reportedly spent €2 million ($2.1 million) to shoot the latest season of the Amazon reality competition series on the ancient site. “Beast […",
       "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/10/Channing-Dungey-David-Stapf-and-Matt-Thunell.jpg"
+      "image": "https://variety.com/wp-content/uploads/2026/12/Mr-Beast.jpg"
     },
     {
-      "title": "Hollywood Faces Skeptics in Congress on Federal Tax Credit: “Is This Actually the Most Moral Allocation?”",
-      "link": "https://www.hollywoodreporter.com/business/business-news/hollywood-federal-tax-credit-skeptics-1236773608/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-10T21:59:03Z",
-      "summary": "Speaking with a committee that included both champions of the bill and critics, industry players including Sean Astin and Ron Howard answered challenging questions on Thursday.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Daniel Radcliffe Told HBO’s ‘Harry Potter’ Actor Dominic McLaughlin to ‘Be Nice to the Crew’: ’They’re Very Important People’",
-      "link": "https://variety.com/2026/tv/news/daniel-radcliffe-hbo-harry-potter-dominic-mclaughlin-letter-1236971773/",
+      "title": "Misan Harriman Boards IDA Award-Winning Documentary ‘Concrete Land’ as Executive Producer (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/global/misan-harriman-boards-ida-winner-concrete-land-1236967519/",
       "source": "Variety",
-      "published": "2026-12-10T21:51:46Z",
-      "summary": "There’s one piece of advice one Harry Potter gave to another: It takes a village to build a wizarding world. Dominic McLaughlin, who will succeed Daniel Radcliffe as the Boy Who Lived in HBO’s upcoming “Harry Potter” reboot, told People that Radcliffe offered a few nuggets of wisdom in a letter following his casting in the […]",
+      "published": "2026-12-11T12:34:54Z",
+      "summary": "“Concrete Land,” the Jordanian-Palestinian documentary that has been gaining momentum as awards season shifts into higher gear, has added acclaimed photographer and Oscar-nominated filmmaker Misan Harriman as an executive producer. Directed by Asmahan Bkerat and co-produced and edited by Ban Maraqa, the feature documentary was shot over eight years using a h…",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/11/Concrete-Land-family.jpg"
+    },
+    {
+      "title": "‘The Traitors’ U.K. Confirms Season 5 Release Schedule, Unveils Trailer and Two More BBC iPlayer Spinoffs",
+      "link": "https://variety.com/2026/tv/news/traitors-uk-season-5-schedule-trailer-spinoffs-1236972331/",
+      "source": "Variety",
+      "published": "2026-12-11T12:16:58Z",
+      "summary": "The BBC has confirmed a Jan. 1 premiere for the fifth season of “The Traitors,” releasing a trailer and unveiling two companion programs that will stream exclusively on BBC iPlayer. The opening episode will air at 8 p.m. on BBC One and BBC iPlayer. Claudia Winkleman hosts again as a new group of contestants heads […]",
       "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/03/dominic-mclaughlin_0.jpg"
+      "image": "https://variety.com/wp-content/uploads/2026/12/The-Traitors-Season-5.jpg"
     },
     {
-      "title": "Where to Stream NBC 100th Anniversary Special: ‘Friends’ Tribute, ‘The Office’ Reunion and More",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-nbc-100th-anniversary-special-nbc100-live-stream-free-1236774244/",
+      "title": "Does the U.K. Need a Tax Credit for Commercials in the Age of AI?",
+      "link": "https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/",
       "source": "The Hollywood Reporter",
-      "published": "2026-12-10T21:37:45Z",
-      "summary": "'NBC100: The Live Celebration' is the network's highly-anticipated three-hour primetime special, reuniting the biggest names in TV, film, music and sports.",
+      "published": "2026-12-11T11:30:03Z",
+      "summary": "Experts discussed existing production incentives in film and TV, global competition for ad productions and the rise of artificial intelligence at Focus 2026 in London.",
       "category": "movies",
       "image": ""
     },
     {
-      "title": "Oscar Predictions: Critics Can’t Agree on Best Picture, but ‘The Odyssey’ Is Building the Season’s Broadest Coalition Ahead of Shortlist Voting Deadline",
-      "link": "https://variety.com/lists/2027-oscars-predictions/",
+      "title": "Sundance-Bound ‘Serra’ Boarded by Cercamon (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/global/sundance-serra-cercamon-1236971388/",
       "source": "Variety",
-      "published": "2026-12-10T21:35:00Z",
-      "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect pe…",
+      "published": "2026-12-11T11:14:01Z",
+      "summary": "Sebastien Chesneau’s Cercamon has boarded world sales for “Serra,” the debut feature by Kosovo- and Switzerland-based director Aulona Selmani, just announced as part of Sundance’s World Dramatic Competition. The film, whose title means “Greenhouse,” is billed as an earthy, intricate yet luminous family drama centering on a mother-daughter relationship within…",
       "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/odyssey-1.jpg"
+      "image": "https://variety.com/wp-content/uploads/2026/12/Serra.jpg"
     },
     {
-      "title": "Lionsgate Studios and France’s Mediawan Are in Merger Talks",
-      "link": "https://variety.com/2026/film/news/lionsgate-mediawan-merger-talks-1236971681/",
-      "source": "Variety",
-      "published": "2026-12-10T21:32:01Z",
-      "summary": "Lionsgate Studios, long rumored to be an acquisition target, is discussing a potential merger with Mediawan, the French entertainment production firm that has been on a buying streak of late, Variety has confirmed. Reps for Lionsgate and Mediawan declined to comment. The talks between the companies were first reported Thursday by Reuters. The merger proposal…",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/10/The-Hunger-Games-Sunrise-on-the-Reaping-112025-2-898cb8cfc0dd456aa1349862722bdf26.jpg"
-    },
-    {
-      "title": "Don McLean, “American Pie” Singer-Songwriter, Dies at 81",
-      "link": "https://www.hollywoodreporter.com/music/music-news/don-mclean-dead-american-pie-singer-1236774294/",
+      "title": "Europe’s Animation Producers Call for Streaming Quotas for Cartoons, Kids’ Content",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/europe-animation-wants-streaming-quotas-for-cartoons-1236774728/",
       "source": "The Hollywood Reporter",
-      "published": "2026-12-10T21:22:46Z",
-      "summary": "His poignant song, inspired by the death of Buddy Holly — it was “the day the music died” — remained the longest song to reach No. 1 for 50 years.",
+      "published": "2026-12-11T11:09:33Z",
+      "summary": "Producers want France-style investment rules for animation across Europe and are opposing proposed cuts to EU media funding.",
       "category": "movies",
       "image": ""
     },
     {
-      "title": "‘P-Valley’ Scores Strong Viewing Numbers for Long-Awaited Third Season Debut",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/p-valley-final-season-ratings-premiere-weekend-1236774252/",
+      "title": "I Got a Cheat Skill in Another World Season 2's 2nd Video Reveals Songs, January 12 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/i-got-a-cheat-skill-in-another-world-season-2-2nd-video-reveals-songs-january-12-debut/.244695",
+      "source": "Anime News Network",
+      "published": "2026-12-11T11:00:00Z",
+      "summary": "Leo Ieiri, RIM perform opening, ending songs",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Paolo Sorrentino Returning to TV With Netflix Series Based on ‘Everybody’s Right,’ His Novel About a Charismatic, Cocaine-Addled Pop Star",
+      "link": "https://variety.com/2026/tv/global/paolo-sorrentino-netflix-series-everybodys-right-novel-1236972277/",
+      "source": "Variety",
+      "published": "2026-12-11T11:00:00Z",
+      "summary": "Ten years after making a splash with an American pontiff played by Jude Law in “The Young Pope,” Paolo Sorrentino is returning to TV storytelling. This time, the Oscar-winning Italian auteur is going back to his roots with a Netflix show that will bring to the screen Tony Pagoda, a cocaine-addicted Neapolitan pop singer who […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-2-3.jpg"
+    },
+    {
+      "title": "‘Young Pope’ Director Paolo Sorrentino Returns to Series With Netflix’s ‘Everybody’s Right’",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/paolo-sorrentino-returns-to-tv-with-new-netflix-series-1236774692/",
       "source": "The Hollywood Reporter",
-      "published": "2026-12-10T21:17:33Z",
-      "summary": "The Starz series draws 370 million minutes of watch time for the final season's opening weekend.",
+      "published": "2026-12-11T11:00:00Z",
+      "summary": "The four-part series, an adaptation of his own novel, will be the first TV work from the Oscar-winning director ('The Great Beauty') since 'The Young Pope' and its sequel 'The New Pope.'",
       "category": "movies",
       "image": ""
     },
     {
-      "title": "Tao Sundance Lives! Nightclub Pop-Up Heads to Colorado as Official Film Festival Partner (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/news/tao-sundance-boulder-pop-up-festival-partner-1236971707/",
-      "source": "Variety",
-      "published": "2026-12-10T21:11:33Z",
-      "summary": "Hollywood is about to show those Colorado college students how it’s done. Tao, the longtime afterhours hang at Sundance, is moving to Boulder along with the prominent film festival. Tao Group Hospitality will put on a new pop-up nightlife experience at Boulder’s famed Fox Theater on January 22 and 23, aligned with Sundance’s packed opening […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2195825957.jpg"
-    },
-    {
-      "title": "Disney Hires Jennifer Prince as Head of Commercial Partnerships",
-      "link": "https://www.hollywoodreporter.com/business/business-news/disney-hires-jennifer-prince-commercial-partnerships-1236774198/",
+      "title": "Universal Music, Singapore’s Temasek Planning $800M Venture to Invest in Chinese Music Catalogs",
+      "link": "https://www.hollywoodreporter.com/business/business-news/universal-music-group-temasek-invest-china-music-catalogs-1236774718/",
       "source": "The Hollywood Reporter",
-      "published": "2026-12-10T21:00:07Z",
-      "summary": "The newly-created role will see Prince, currently chief commercial officer of the Los Angeles Rams, work with brands around the world seeking to partner with Disney.",
+      "published": "2026-12-11T10:35:45Z",
+      "summary": "\"Greater China’s influence on the global music industry goes far beyond its market size,\" says Timothy Xu, chairman & CEO, Greater China, at UMG about the vision for Strait Music.",
       "category": "movies",
       "image": ""
     },
     {
-      "title": "Disney Hires L.A. Rams Exec Jen Prince as Its First Head of Commercial Partnerships",
-      "link": "https://variety.com/2026/biz/news/disney-jennifer-prince-head-of-commercial-partnerships-1236971563/",
-      "source": "Variety",
-      "published": "2026-12-10T21:00:00Z",
-      "summary": "Jen Prince is trading her rams’ horns for mouse ears. Disney has hired Prince, a veteran media and business executive, in the newly created role of head of commercial partnerships in which she will oversee brand partnerships across the company’s entire portfolio of businesses. Prince has served as chief commercial officer of the Los Angeles […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Jen-Prince-Disney.jpeg"
+      "title": "Gacha Girls Corps TV Anime Unveils 2nd Promo Video, Ending Song",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/gacha-girls-corps-tv-anime-unveils-2nd-promo-video-ending-song/.244694",
+      "source": "Anime News Network",
+      "published": "2026-12-11T10:07:34Z",
+      "summary": "Norl Fanya, Estel, Shisuha Alvy perform ending theme",
+      "category": "anime",
+      "image": ""
     },
     {
-      "title": "‘Nothing to See Here: Watts’ Documentary Blends Perspectives on Conflict to Call for Peace and Healing: ‘There’s a Watts in Every State’",
-      "link": "https://variety.com/2026/film/news/nothing-to-see-here-watts-documentary-screening-1236971436/",
+      "title": "‘The Opportunist,’ a Mordant Argentinean ‘Wild Tales’-Style Thriller, Swooped on by Film Factory",
+      "link": "https://variety.com/2026/film/global/consumidor-final-wild-tales-diego-peretti-joaquin-furriel-1236972291/",
       "source": "Variety",
-      "published": "2026-12-10T20:52:40Z",
-      "summary": "If you want to get to know a place, talk to people who live there. That’s the underlying concept of the documentary “Nothing to See Here: Watts,” which recruited residents of Watts to tell their stories during a period of heightened gang violence in the south Los Angeles neighborhood. The project brought together 20 people […]",
+      "published": "2026-12-11T09:47:15Z",
+      "summary": "Bringing to market one of the most sellable titles from Latin America in early 2027, Film Factory Entertainment has swooped on international sales rights to “The Opportunist” (“Consumidor Final”) headed by Joaquín Furriel, star of the Martin Scorsese-presented Tribeca hit “The Freshly Cut Grass.” He plays opposite Diego Peretti, lead of “Los Simuladores,” th…",
       "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/JC2_7403.jpg"
+      "image": "https://variety.com/wp-content/uploads/2026/12/Consumidor-Final.jpg"
     },
     {
-      "title": "Robert Pattinson Says He Found Out About James Bond Casting Only ‘20 Minutes’ Before the News Broke",
-      "link": "https://variety.com/2026/film/news/robert-pattinson-james-bond-news-20-minutes-before-announcement-1236971673/",
-      "source": "Variety",
-      "published": "2026-12-10T20:49:46Z",
-      "summary": "Even 007 can’t learn every secret in advance. Robert Pattinson told Sky News on Wednesday that the process of picking the next James Bond was so secretive that he only learned he had gotten the role moments before Amazon MGM revealed his casting to the world last month via an Instagram post on the “007” account. […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2299700681.jpg"
+      "title": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
+      "source": "Anime News Network",
+      "published": "2026-12-11T09:27:49Z",
+      "summary": "Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films",
+      "category": "anime",
+      "image": ""
     },
     {
-      "title": "The Best Netflix Movies of 2026",
-      "link": "https://variety.com/lists/best-netflix-movies-2026/",
-      "source": "Variety",
-      "published": "2026-12-10T20:30:00Z",
-      "summary": "This year’s Netflix movies run the gamut, from the most prestigious festival titles like Cannes best director winner “La Bola Negra” to pure escapism — “Thrash,” we’re looking at you. The streamer had a big shakeup in the executive ranks this year, so it will be interesting to see if the types of films in […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Best-Netflix-Movies-of-2026.jpg"
+      "title": "Resident Evil Requiem Game DLC 'Echoes of Spencer' Revealed for Release on March 19",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/resident-evil-requiem-game-dlc-echoes-of-spencer-revealed-for-release-on-march-19/.244682",
+      "source": "Anime News Network",
+      "published": "2026-12-11T09:23:18Z",
+      "summary": "Resident Evil Requiem Anniversary Edition to include 'Echoes of Spencer' DLC, collab costumes, bonus videos, more extras",
+      "category": "anime",
+      "image": ""
     },
     {
-      "title": "Jennifer Zhang’s ‘Trüebadour’ to Open Dances With Films NYC — Film News in Brief",
-      "link": "https://variety.com/2026/film/news/film-news-in-brief-dec-7-2026-1236967825/",
+      "title": "George and Amal Clooney Meet Pope Leo Prior to Attending Vatican Christmas Concert",
+      "link": "https://variety.com/2026/film/global/george-amal-clooney-vatican-christmas-concert-1236972273/",
       "source": "Variety",
-      "published": "2026-12-10T20:30:00Z",
-      "summary": "Dances With Films announced Thursday the film lineup for the fifth annual NYC edition of its bicoastal indie-focused film festival taking place Jan. 6-11. Jennifer Zhang’s “Trüebadour” will make its world premiere as the opening night feature. Daniel E. Catullo III’s latest documentary “Unleashed Spirits: The Rise of the Hollywood Vampires” is the closing ni…",
+      "published": "2026-12-11T09:20:52Z",
+      "summary": "George and Amal Clooney attended an audience with Pope Leo on Friday along with other artists, including Susan Sarandon and Joan Baez, prior to a Vatican Christmas concert during which George Clooney is expected to launch an appeal for global peace. The papal audience in the Apostolic Palace was held one day before Saturday’s taping […]",
       "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/TRUEBADOUR-5.jpg"
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2309350782.jpg"
+    },
+    {
+      "title": "A Reincarnated Witch Spells Doom Manga Gets TV Anime in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/a-reincarnated-witch-spells-doom-manga-gets-tv-anime-in-2027/.244689",
+      "source": "Anime News Network",
+      "published": "2026-12-11T09:00:47Z",
+      "summary": "Atelier Peuplier animates Tail Yuzuhara's story of girl reincarnated with only destructive spells",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Sadie Frost, Nicky Whelan Wrap ‘Dead Sexy,’ a Horror Satire About ‘OnlyFans-Style Fame’ (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/news/sadie-frost-nicky-whelan-wrap-dead-sexy-onlyfans-style-fame-1236971150/",
+      "source": "Variety",
+      "published": "2026-12-11T08:00:00Z",
+      "summary": "Sadie Frost and Nicky Whelan have wrapped “Dead Sexy,” a British horror film that Dreamtown Entertainment described as being about “OnlyFans-style fame, AI and an audience that has paid to see everything and still wants more.” Frost (“Bram Stoker’s Dracula”) and Whelan (“Hall Pass,” “The Wedding Ringer”) head an ensemble that also includes Jack McEvoy […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Sadie-Frost-Nicky-Whelan.jpg"
+    },
+    {
+      "title": "The Legend of Zelda: Ocarina of Time Wins Best Art Direction at The Game Awards 2026",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/the-legend-of-zelda-ocarina-of-time-wins-best-art-direction-at-the-game-awards-2026/.244665",
+      "source": "Anime News Network",
+      "published": "2026-12-11T07:40:43Z",
+      "summary": "Pokémon Pokopia wins 2 awards, Marvel Tōkon: Fighting Souls wins Best Fighting Game",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Shinji Mikami's Unbound Studio Reveals Project Sanguis, 2 More Games",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/shinji-mikami-unbound-studio-reveals-project-sanguis-2-more-games/.244673",
+      "source": "Anime News Network",
+      "published": "2026-12-11T07:21:09Z",
+      "summary": "LUFONA: Lior's Nocturn 3D action-puzzle game from director Sosuke Honda debuts next year",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "‘Ramayana,’ India’s $205 Million Blockbuster, to Launch JioHotstar’s Rental Service With Extended Cut",
+      "link": "https://variety.com/2026/film/news/ramayana-part-one-jiohotstar-rental-premiere-extended-cut-1236972270/",
+      "source": "Variety",
+      "published": "2026-12-11T06:59:57Z",
+      "summary": "“Ramayana: Part One,” the Ranbir Kapoor-starring mythological epic that has grossed more than $205 million worldwide, will arrive on streamer JioHotstar on Dec. 17 in an extended edition, becoming the first title the Indian streamer offers as a paid rental. The deal between JioHotstar and Prime Focus Studios, the production company founded by producer Namit…",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/11/Ramayana-part-1.jpg"
+    },
+    {
+      "title": "Guilty Gear -Strive- Game Reveals Ragna the Bloodedge DLC Character",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/guilty-gear-strive-game-reveals-ragna-the-bloodedge-dlc-character/.244683",
+      "source": "Anime News Network",
+      "published": "2026-12-11T06:57:01Z",
+      "summary": "Character from BlazBlue franchise launches as part of season 5 pass on December 11",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Cygames' Lost Order Game Launches for iOS, Android, PC via Steam in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/cygames-lost-order-game-launches-for-ios-android-pc-via-steam-in-2027/.244677",
+      "source": "Anime News Network",
+      "published": "2026-12-11T06:35:33Z",
+      "summary": "Game was first announced in 2016",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
+      "link": "https://variety.com/2026/gaming/news/xbox-responds-big-walk-boycott-game-awards-1236972256/",
+      "source": "Variety",
+      "published": "2026-12-11T05:53:23Z",
+      "summary": "Xbox owner Microsoft has responded to a call for a boycott against the company, which was made by a developer behind hit indie game “Big Walk” during an acceptance speech at The Game Awards Thursday. “We respect the right of creators and players to express their views,” a Microsoft spokesperson said in a statement to […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Game-Awards-Jake-Strasser.png"
+    },
+    {
+      "title": "Persona 6 Game Gives 1st Look at Character in Short Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/persona-6-game-gives-1st-look-at-character-in-short-video/.244684",
+      "source": "Anime News Network",
+      "published": "2026-12-11T05:48:22Z",
+      "summary": "Game to launch for PS5, Xbox Series X|S, Xbox PC, Xbox Cloud, Switch 2, PC via Steam",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Resident Evil Veronica Remake Game Reveals 2nd Trailer",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/resident-evil-veronica-remake-game-reveals-2nd-trailer/.244667",
+      "source": "Anime News Network",
+      "published": "2026-12-11T05:27:23Z",
+      "summary": "Game debuts for PS5, Switch 2, Xbox Series X|S, PC in fall 2027",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Capcom Reveals Ace Attorney: Next Chapter Game",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-11/capcom-reveals-ace-attorney-next-chapter-game/.244685",
+      "source": "Anime News Network",
+      "published": "2026-12-11T05:01:01Z",
+      "summary": "Series creator Shu Takumi to direct, write all-new game",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "FromSoftware Reveals Armored Core Prisoner's Vigil Game for 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/fromsoftware-reveals-armored-core-prisoner-vigil-game-for-2027/.244681",
+      "source": "Anime News Network",
+      "published": "2026-12-11T04:14:40Z",
+      "summary": "Game will feature co-op mode with cross-play capability",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Amazon’s ‘Secret Level’ Video Game Anthology Sets Season 2 Episodes: ‘Slay the Spire,’ ‘Halo,’ ‘Warcraft,’ ‘Pong’ and More Adaptations",
+      "link": "https://variety.com/2026/tv/news/secret-level-season-2-slay-the-spire-halo-warcraft-episodes-1236971411/",
+      "source": "Variety",
+      "published": "2026-12-11T03:51:46Z",
+      "summary": "Amazon has unveiled the first details about the second season of its adult animated video game anthology series, “Secret Level,” including a planned Summer 2027 release window. Per the official description for “Secret Level” Season 2, “Original, mind-bending stories set in the worlds of the most beloved and popular games of all time, the groundbreaking […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/games.jpg"
+    },
+    {
+      "title": "Justin Timberlake Says He Was ‘Stunted’ by Britney Spears’ Cheating and Disputes Claims From Her Memoir: ‘Just Not the Way It Happened’",
+      "link": "https://variety.com/2026/tv/news/justin-timberlake-britney-spears-cheating-memoir-documentary-1236969621/",
+      "source": "Variety",
+      "published": "2026-12-11T03:45:00Z",
+      "summary": "SPOILER ALERT: The following story contains details from the first two episodes of “Timberlake,” now streaming on Apple TV. Justin Timberlake and Britney Spears’ romance is at the center of his the documentary, “Timberlake.” The first two episodes of the Apple TV doc, directed by Fisher Stevens, dropped on Dec. 10, and dive into the […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2023/10/GettyImages-2255584-e1796847889308.jpg"
+    },
+    {
+      "title": "Resident Evil Fragments Animated Anthology Series Announced Featuring Episodes by MAPPA, Wit Studio, Orange",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/resident-evil-fragments-animated-anthology-series-announced-featuring-episodes-by-mappa-wit-studio-/.244676",
+      "source": "Anime News Network",
+      "published": "2026-12-11T03:16:11Z",
+      "summary": "1st 3 episodes of 9 total episodes will be available with Resident Evil Requiem Anniversary Edition",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "The Fake Alchemist Anime Reveals Visuals, 2027 Debut",
+      "link": "https://www.animenewsnetwork.com/daily-briefs/2026-12-10/the-fake-alchemist-anime-reveals-visuals-2027-debut/.244655",
+      "source": "Anime News Network",
+      "published": "2026-12-11T03:00:00Z",
+      "summary": "Kadokawa announced on Friday that the television anime of storywriter Jirō Sugiura and artist Umemaru's The Fake Alchemist (Nisemono no Renkinjutsushi)...",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "FromSoftware's The Duskbloods Game Reveals March 18, 2027 Release",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/fromsoftware-the-duskbloods-game-reveals-march-18-2027-release/.244675",
+      "source": "Anime News Network",
+      "published": "2026-12-11T02:53:29Z",
+      "summary": "Game launches exclusively for Switch 2",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Michael J. Fox Reunites With ‘Family Ties’ Cast 37 Years After Series Finale, Earns Standing Ovation at NBC100",
+      "link": "https://variety.com/2026/tv/news/michael-j-fox-family-ties-reunion-nbc100-1236970635/",
+      "source": "Variety",
+      "published": "2026-12-11T02:37:59Z",
+      "summary": "The cast of “Family Ties” reunited on Thursday as part of NBC’s massive 100-year celebration. Michael J. Fox (Alex P. Keaton) Michael Gross (Steve Keaton), Justine Bateman (Mallory Keaton), Tina Yothers (Jennifer Keaton) and Tracey Pollan (Ellen Reed) came out on stage “NBC100: The Live Celebration,” which took place at the Dolby Theater in Los […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/2309286594.jpg"
+    },
+    {
+      "title": "David Letterman and Conan O’Brien Team Up to Grill NBC: Working Here ‘Was Like “Game of Thrones.” So Great Until the End’",
+      "link": "https://variety.com/2026/tv/news/david-letterman-conan-obrien-grill-nbc-1236972091/",
+      "source": "Variety",
+      "published": "2026-12-11T02:34:14Z",
+      "summary": "David Letterman and Conan O’Brien presented a tribute to famed “Tonight Show” host Jonny Carson at “NBC100: The Live Celebration” on Thursday night — but not before dragging the network for snubbing them in the past. “Well, here we are at NBC, and I was thinking to myself, ‘Oh, man, so many repressed memories,'” said […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/1400019197.jpg"
+    },
+    {
+      "title": "Capcom Reveals Dead Rising Wreckoning Game",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/capcom-reveals-dead-rising-wreckoning-game/.244670",
+      "source": "Anime News Network",
+      "published": "2026-12-11T02:20:47Z",
+      "summary": "Game launches for PS5, Xbox Series X|S, Switch 2, PC via Steam in 2028",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "‘30 Rock’ Reunion: Jack McBrayer and Tracy Morgan Slam Dr. Oz During ‘NBC100’ Live Show",
+      "link": "https://variety.com/2026/tv/news/30-rock-reunion-jack-mcbrayer-tracy-morgan-nbc100-1236969299/",
+      "source": "Variety",
+      "published": "2026-12-11T02:16:32Z",
+      "summary": "Kenneth Parcell has returned. On Thursday night, during “NBC100: The Live Celebration,” Jack McBrayer led a “30 Rock” reunion during the special, which was filmed at the Dolby Theatre in Los Angeles. In the segment, McBrayer addressed the live audience. “Happy birthday, NBC! I know technically you’re a corporation, but in my heart you’ll always […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/30-Rock-reunion.jpg"
+    },
+    {
+      "title": "‘The Lord of the Rings: Legolas’ Video Game in the Works From Crystal Dynamics",
+      "link": "https://variety.com/2026/gaming/news/the-lord-of-the-rings-legolas-video-game-1236972096/",
+      "source": "Variety",
+      "published": "2026-12-11T02:16:21Z",
+      "summary": "A new “Lord of the Rings” video game is coming, and this one stars everyone’s favorite archer from Mirkwood forest. Unveiled via a brief teaser video during The Game Awards on Thursday, “The Lord of the Rings: Legolas” is a video game in the works at “Tomb Raider” developer Crystal Dynamics. No additional details were […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2016/12/orlando-bloom.jpg"
+    },
+    {
+      "title": "Final Fantasy VII Revelation Game Reveals 'Battle for the Planet' Trailer",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/final-fantasy-vii-revelation-game-reveals-battle-for-the-planet-trailer/.244671",
+      "source": "Anime News Network",
+      "published": "2026-12-11T02:09:14Z",
+      "summary": "Game launches on April 8 for PS5, Xbox Series X|S, Switch 2, PC",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Kingdom Hearts IV Game Reveals Haunted Mansion, Zootopia Worlds in Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/kingdom-hearts-iv-game-reveals-haunted-mansion-zootopia-worlds-in-video/.244672",
+      "source": "Anime News Network",
+      "published": "2026-12-11T02:00:34Z",
+      "summary": "Vincent Valentine from Final Fantasy VII will appear in game",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Janet Jackson Defends Justin Timberlake, 22 Years After Super Bowl Incident: ‘He Was Treated Unfairly’ and ‘Is Still Going Through It’",
+      "link": "https://variety.com/2026/music/news/janet-jackson-defends-justin-timberlake-apple-documentary-super-bowl-1236971660/",
+      "source": "Variety",
+      "published": "2026-12-11T02:00:00Z",
+      "summary": "SPOILER ALERT: The following story contains details from the first two episodes of “Timberlake,” now streaming on Apple TV. Janet Jackson opens up about the infamous Super Bowl wardrobe malfunction during a brief appearance in Apple TV’s four-part documentary series “Timberlake,” defending Justin Timberlake by stating he was “treated very unfairly” over the…",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/jt-jj.jpg"
+    },
+    {
+      "title": "Street Fighter 6 Game Previews DLC Character Tifa From Final Fantasy VII in Video",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/street-fighter-6-game-previews-dlc-character-tifa-from-final-fantasy-vii-in-video/.244668",
+      "source": "Anime News Network",
+      "published": "2026-12-11T01:36:50Z",
+      "summary": "Character debuts on January 26",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Tales of the Abyss Reprise Game Announced for 2027 (Updated)",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/tales-of-the-abyss-reprise-game-announced-for-2027/.244669",
+      "source": "Anime News Network",
+      "published": "2026-12-11T01:22:03Z",
+      "summary": "Game will launch for PS5, Switch 2, Xbox Series X|S, PC via Steam",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Monster Hunter Wilds Game's Ascendance Expansion Launches Open Beta Today",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-10/monster-hunter-wilds-game-ascendance-expansion-launches-open-beta-today/.244666",
+      "source": "Anime News Network",
+      "published": "2026-12-11T01:03:45Z",
+      "summary": "New video previews new monsters",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "How Andrew Scott’s Hamlet Inspired ‘Elsinore’ Score’s Bold Evolution",
+      "link": "https://variety.com/2026/artisans/news/elsinore-score-composer-stefan-gregory-hamlet-1236971849/",
+      "source": "Variety",
+      "published": "2026-12-11T00:29:21Z",
+      "summary": "If at first you don’t succeed, try, try again. As cliché as it sounds, that’s exactly what “Elsinore” composer Stefan Gregory had to do. Written by Stephen Beresford and directed by Simon Stone, “Elsinore” stars Andrew Scott and follows the deeply emotional and inspirational true story of Ian Charleson as he confronts his mortality with […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/07/elsinore.jpg"
     },
     {
       "title": "Cygames to Migrate 5 Games to Amazon Web Services After Unauthorized Access Incident at Current Server Provider NHN Techorus",
@@ -189,87 +477,6 @@
       "summary": "Affected games include Granblue Fantasy , Japanese version of Uma Musume Pretty Derby",
       "category": "anime",
       "image": ""
-    },
-    {
-      "title": "Jaafar Jackson on His Three Years of Preparation for ‘Michael’ and ‘Exhausting’ Two-Day ‘Thriller’ Shoot",
-      "link": "https://variety.com/2026/film/news/jaafar-jackson-preparation-michael-1236970206/",
-      "source": "Variety",
-      "published": "2026-12-10T20:00:00Z",
-      "summary": "Before diving into the character of a lifetime by playing global superstar Michael Jackson, Jaafar Jackson had to learn how to act because the film marked his debut role. The singer’s nephew worked for three years learning to navigate all the moving parts of a film set and how to remain vulnerable on camera, while […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/JCO12168.jpg"
-    },
-    {
-      "title": "What to Expect on ‘NBC100: The Live Celebration’: A ‘Friends’ Surprise, Emotional ‘This Is Us’ Moment and the First ‘Office’ Reunion Since Its Finale",
-      "link": "https://variety.com/2026/tv/news/nbc100-live-celebration-what-expect-friends-office-reunion-1236971594/",
-      "source": "Variety",
-      "published": "2026-12-10T19:47:27Z",
-      "summary": "NBC likes a good anniversary. Last year, it celebrated the 50th year of “Saturday Night Live”; on Thursday, it has an even bigger responsibility: summing up the first century of NBC via its most memorable stars and TV shows in a three-hour special. That’s the plan for “NBC100: The Live Celebration,” which airs Thursday from […]",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2025/09/TCDOFFI_EC059-e1757011016199.jpg"
-    },
-    {
-      "title": "Hou Hsiao-hsien Cinematographer Mark Lee Ping-bing on the Director’s Alzheimer’s, His Own ‘Goodbye South, Goodbye’ Regrade and a Possible 2027 Ang Lee Shoot",
-      "link": "https://variety.com/2026/film/festivals/hou-hsiao-hsien-dp-directors-alzheimers-next-ang-lee-film-1236971621/",
-      "source": "Variety",
-      "published": "2026-12-10T19:43:34Z",
-      "summary": "Revered cinematographer Mark Lee Ping-bing often checks on Hou Hsiao-hsien, his longtime collaborator and lifelong friend. The Taiwanese auteur behind “A City of Sadness” and “The Assassin” retired after his family announced in 2023 that he had been diagnosed with Alzheimer’s disease. “Of course, [we know] he’s not going to get better – we’re always […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Mark-Lee-Bing-pin.jpg"
-    },
-    {
-      "title": "‘The Way Home’ Team Set to Adapt ‘The Summer We Met’ Novel for Hallmark+ (EXCLUSIVE)",
-      "link": "https://variety.com/2026/tv/news/the-way-home-team-adapt-the-summer-we-met-hallmark-plus-1236970919/",
-      "source": "Variety",
-      "published": "2026-12-10T19:30:00Z",
-      "summary": "The mother-daughter producing team behind “The Way Home” has found their next project. Heather Conkie and Alex Clarke will showrun and executive produce “The Summer We Met,” a multigenerational drama based on Hope Holloway and Cecilia Scott’s novel of the same name, for Hallmark+. Production on the 10-episode drama is set to start in the […]",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/The-Summer-we-met.jpg"
-    },
-    {
-      "title": "Colin Farrell to Star in Prime Video’s A24 Adaptation of Hit Novel ‘We Begin at the End’ (EXCLUSIVE)",
-      "link": "https://variety.com/2026/tv/news/colin-farrell-prime-video-we-begin-at-the-end-adaptation-1236971066/",
-      "source": "Variety",
-      "published": "2026-12-10T19:00:00Z",
-      "summary": "Colin Farrell has signed on to star in “We Begin at the End,” a new drama from A24 that has landed at Prime Video, which won a competitive bidding war for the property. The series is based on the novel by Chris Whitaker, and comes from David E. Kelley and Boo Killebrew, who co-wrote the […]",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Collin-Farrell-We-Begin-at-the-End.jpg"
-    },
-    {
-      "title": "‘Love Story’ Star Sarah Pidgeon Joins ‘The Corrections’ Series at Netflix",
-      "link": "https://variety.com/2026/tv/news/love-story-sarah-pidgeon-the-corrections-series-netflix-1236970738/",
-      "source": "Variety",
-      "published": "2026-12-10T18:30:00Z",
-      "summary": "Sarah Pidgeon has joined “The Corrections” series adaptation at Netflix, Variety has learned. Pidgeon will star in the series alongside previously announced cast members Meryl Streep, Kevin Kline, Alden Ehrenreich, and Ebon Moss-Bachrach. “The Corrections” is based on the book of the same name by Jonathan Franzen. The logline describes the show as “a sharply…",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Sarah-Pidgeon-Headshot_Credit-PictureGroup-for-FXJPG-e1796853524679.jpeg"
-    },
-    {
-      "title": "‘Einstein’ Trailer: Matthew Gray Gubler and Melissa Fumero Team Up to Solve Cases in CBS Series",
-      "link": "https://variety.com/2026/tv/news/einstein-trailer-matthew-gray-gubler-melissa-fumero-1236971515/",
-      "source": "Variety",
-      "published": "2026-12-10T18:00:00Z",
-      "summary": "CBS released the trailer for “Einstein,” an upcoming dramedy starring Matthew Gray Gubler as the equally genius but far less motivated great-grandson of Albert Einstein. When local police detective Teri London (Melissa Fumero) needs help solving some of her most puzzling cases, she recruits Lewis “Lew” Einstein (Gubler), whose recklessness gets him in troubl…",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/EINSTEIN3171843_EINS_S1_0552bc_RZ.jpg"
-    },
-    {
-      "title": "Gwyneth Paltrow on Goop Podcasting and Possible ‘Avengers: Doomsday’ Appearance: ‘I Don’t Think So, but I’m Not 100% Sure’",
-      "link": "https://variety.com/2026/digital/columns/gwyneth-paltrow-podcast-avengers-doomsday-appearance-1236971020/",
-      "source": "Variety",
-      "published": "2026-12-10T17:56:46Z",
-      "summary": "Gwyneth Paltrow is remaining very coy about her possible return to “Avengers: Doomsday.” When asked by Variety on Wednesday night if she’s in the movie, the Oscar winner smiled. “I don’t think so, but I’m not 100% sure,” she said. Variety caught up with Paltrow at her Goop and Netflix launch reception for her video […]",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/98th-Annual-Oscars-Arrivals-1000_d53beb.jpg"
-    },
-    {
-      "title": "‘The Spot’ Trailer: Claire Danes, Ewan McGregor Are Suspected of Hit and Run in Hulu Drama Series",
-      "link": "https://variety.com/2026/tv/news/the-spot-trailer-claire-danes-ewan-mcgregor-hulu-series-1236971434/",
-      "source": "Variety",
-      "published": "2026-12-10T17:30:00Z",
-      "summary": "Hulu has released the trailer for the upcoming drama series “The Spot” starring Claire Danes and Ewan McGregor. The official logline for the show states that it follows “a successful surgeon (Danes) and her schoolteacher husband (McGregor) who begin to suspect she might be responsible for a child’s hit-and-run death. Their quest for truth spirals […]",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/The-Spot-hulu.jpg"
     },
     {
       "title": "Netflix Streams Grotesqqque Anime Film Worldwide on December 25",
@@ -421,204 +628,6 @@
       "source": "Anime News Network",
       "published": "2026-12-09T15:02:59Z",
       "summary": "Reol performs \"NOIR\" for January 9 series",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Live-Action Sonic the Hedgehog 4 Film's Trailer Introduces Amy, Metal Sonic",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/live-action-sonic-the-hedgehog-4-film-trailer-introduces-amy-metal-sonic/.244623",
-      "source": "Anime News Network",
-      "published": "2026-12-09T14:59:41Z",
-      "summary": "Film opens on March 19",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "The Apothecary Diaries: The Late Lady's Treasure Film Screens in N. America on March 26",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/the-apothecary-diaries-the-late-lady-treasure-film-screens-in-n-america-on-march-26/.244624",
-      "source": "Anime News Network",
-      "published": "2026-12-09T14:49:10Z",
-      "summary": "English-subbed trailer streamed",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Golden Kamuy Anime's Final Arc to Play in Japanese Theaters on March 26 Before TV Airing",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/golden-kamuy-anime-final-arc-to-play-in-japanese-theaters-on-march-26-before-tv-airing/.244621",
-      "source": "Anime News Network",
-      "published": "2026-12-09T12:08:31Z",
-      "summary": "Also: Hirofumi Nojima temporarily replaces Kentarō Itō as Yoshitake Shiraishi",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "'Are You a Landmine, Chihara-san?' Anime Unveils New Video, More Cast, Theme Songs",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/are-you-a-landmine-chihara-san-anime-unveils-new-video-more-cast-theme-songs/.244620",
-      "source": "Anime News Network",
-      "published": "2026-12-09T10:35:28Z",
-      "summary": "Azusa Tachibana, Hiroki Yasumoto, Atsumi Tanezaki join cast of January 7 anime",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Live-Action I'm Kodama Kawashiri Series Unveils Theme Song Artist",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/live-action-im-kodama-kawashiri-series-unveils-theme-song-artist/.244618",
-      "source": "Anime News Network",
-      "published": "2026-12-09T10:16:33Z",
-      "summary": "Protagonist Kanna Hashimoto also performs theme song \"Hare Tokidoki Nonbiri\"",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "SSS-Class Revival Hunter Anime's New Video Unveils More Staff, Opening Song, January 6 Debut",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/sss-class-revival-hunter-anime-new-video-unveils-more-staff-opening-song-january-6-debut/.244619",
-      "source": "Anime News Network",
-      "published": "2026-12-09T09:53:11Z",
-      "summary": "THE JET BOY BANGERZ perform \"FEEL ALIVE\" opening",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "P.A. Works' Shirobako Anime Gets Live-Action Film Next Spring",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/p.a-works-shirobako-anime-gets-live-action-film-next-spring/.244615",
-      "source": "Anime News Network",
-      "published": "2026-12-09T06:56:53Z",
-      "summary": "Anime's Michiko Yokote pens film's script, Atsuhiro Yamada helms film",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Kono Manga ga Sugoi! Editors Unveil Top 2027 Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/kono-manga-ga-sugoi-editors-unveil-top-2027-manga/.244614",
-      "source": "Anime News Network",
-      "published": "2026-12-09T06:30:23Z",
-      "summary": "Nan Nanga's Room 999 , Fumi Yoshinaga's Talent top male, female readers lists",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Shinovi Nexus: Senran Kagura Game Launches on December 1 After Delay",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-09/shinovi-nexus-senran-kagura-game-launches-on-december-1-after-delay/.244569",
-      "source": "Anime News Network",
-      "published": "2026-12-09T05:57:51Z",
-      "summary": "Game launches for iOS, Android, PC via DMM Games",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "The Seven Deadly Sins: Four Knights of the Apocalypse Manga to Enter Final Arc",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/the-seven-deadly-sins-four-knights-of-the-apocalypse-manga-to-enter-final-arc/.244608",
-      "source": "Anime News Network",
-      "published": "2026-12-09T01:38:53Z",
-      "summary": "Sequel series teases start of final arc on December 23",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Corpse Party II: Darkness Distortion Game Gets Delay to July 22, New Switch 2 Version",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/corpse-party-ii-darkness-distortion-game-gets-delay-to-july-22-new-switch-2-version/.244603",
-      "source": "Anime News Network",
-      "published": "2026-12-09T01:00:00Z",
-      "summary": "Game launches for Switch, PS4, PS5, PC with digital Switch 2 release on same day",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/the-invisible-man-and-his-soon-to-be-wife-iwatobineko-launches-new-manga/.244579",
-      "source": "Anime News Network",
-      "published": "2026-12-09T00:00:00Z",
-      "summary": "Ōkami Onii-san to Issho manga launched on Monday",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Puzzle & Dragons Franchise Gets First PC Spinoff Game Task Bar & Dragons",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/puzzle-and-dragons-franchise-gets-first-pc-spinoff-game-task-bar-and-dragons/.244602",
-      "source": "Anime News Network",
-      "published": "2026-12-08T23:00:00Z",
-      "summary": "Trailer streamed for idle defense game launches in early access for PC on December 23",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Voice Actor Jun Hazumi Dies at 92",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/voice-actor-jun-hazumi-dies-at-92/.244573",
-      "source": "Anime News Network",
-      "published": "2026-12-08T22:00:00Z",
-      "summary": "Played Hārī in Jungle Emperor Leo , Jesus in The Flying House , Kiyoteru Kai in Patlabor",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Good Smile Company Partially Restores Account Logins Following Data Breach of Online Store",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/good-smile-company-partially-restores-account-logins-following-data-breach-of-online-store/.244566",
-      "source": "Anime News Network",
-      "published": "2026-12-08T21:30:00Z",
-      "summary": "Store reopens logins after unauthorized 3rd party gained access to users' information on October 23",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Ghost of Tsushima: Legends Anime Reveals Teaser Trailer, New Cast Member",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584",
-      "source": "Anime News Network",
-      "published": "2026-12-08T21:00:00Z",
-      "summary": "Kappei Yamaguchi joins cast of 2028 anime",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Godzilla x Kong: Supernova Film Unveils Teaser Trailer",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/godzilla-x-kong-supernova-film-unveils-teaser-trailer/.244605",
-      "source": "Anime News Network",
-      "published": "2026-12-08T20:45:00Z",
-      "summary": "Film opens on March 26, 2027",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Strangers Publishing Licenses Hitomoji Tatsumi's Dragon Hunters and Other Stories Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/strangers-publishing-licenses-hitomoji-tatsumi-dragon-hunters-and-other-stories-manga/.244601",
-      "source": "Anime News Network",
-      "published": "2026-12-08T20:00:00Z",
-      "summary": "Book with 3 stories launches in English in spring 2027",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Live-Action One Piece Series Season 2 Nominated for Multiple Awards at Children's & Family Emmys",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-one-piece-series-season-2-nominated-for-multiple-awards-at-children-and-family-emmys/.244596",
-      "source": "Anime News Network",
-      "published": "2026-12-08T19:00:00Z",
-      "summary": "Iñaki Godoy, \"Am I Enough (Tony Tony Chopper)\" song also earn nominations for series' 2nd season",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "GKIDS Acquires ghost – end of night Anime Film",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/gkids-acquires-ghost-end-of-night-anime-film/.244599",
-      "source": "Anime News Network",
-      "published": "2026-12-08T18:30:16Z",
-      "summary": "Shingo Natsume, Madhouse's film opens in Japan on February 11",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "P.A. Works Animates Crunchyroll's In-Flight Video for Delta",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/p.a-works-animates-crunchyroll-in-flight-video-for-delta/.244595",
-      "source": "Anime News Network",
-      "published": "2026-12-08T16:42:11Z",
-      "summary": "Video features Crunchyroll's original character Hime",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Live-Action Sonic the Hedgehog 4 Film's Video Clip Teases Upcoming Trailer on December 9",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-08/live-action-sonic-the-hedgehog-4-film-video-clip-teases-upcoming-trailer-on-december-9/.244594",
-      "source": "Anime News Network",
-      "published": "2026-12-08T16:01:09Z",
-      "summary": "Video features scene between Lee Majdoub (Agent Stone), new cast member Nick Offerman",
       "category": "anime",
       "image": ""
     }
