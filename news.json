@@ -1,40 +1,283 @@
 {
-  "updated_at": "2026-12-16T21:05:07Z",
+  "updated_at": "2026-12-17T05:53:44Z",
   "items": [
     {
-      "title": "‘Possible Love’ Star Jeon Do-yeon to Receive Desert Palm Achievement Award at Palm Springs Film Awards (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/awards/jeon-do-yeon-desert-palm-actress-award-possible-love-1236976960/",
+      "title": "Crunchyroll Reveals Title of Makoto Shinkai’s Next Anime Feature",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/crunchyroll-makoto-shinkai-next-anime-feature-title-details-1236779069/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-17T05:24:44Z",
+      "summary": "The next film from the visionary filmmaker behind the blockbuster hits 'Your Name,' 'Weathering with You' and 'Suzume' debuts in 2027.",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
+      "link": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
       "source": "Variety",
+      "published": "2026-12-17T05:02:48Z",
+      "summary": "“Hook” child actor Charlie Korsmo is reflecting on his time working with the legendary Robin Williams. The two both appeared in the 1991 Steven Spielberg film, which saw an adult Peter Pan’s Neverland homecoming with the mission to rescue his children from Captain Hook (played by Dustin Hoffman). “Robin Williams was absolutely, at least at […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDHOOK-TR003-1000.jpg"
+    },
+    {
+      "title": "Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony’s Tom Rothman",
+      "link": "https://variety.com/2026/film/news/tom-holland-fred-astaire-biopic-delayed-avengers-1236977638/",
+      "source": "Variety",
+      "published": "2026-12-17T04:21:55Z",
+      "summary": "Sony Pictures’ Motion Picture Group Chairman and CEO Tom Rothman is setting the record straight on why the studio’s Tom Holland-led Fred Astaire biopic was recently delayed until fall 2027. While some fans believed production had to be pushed because of Holland’s rumored commitment to reprise his role as Spider-Man in Marvel’s forthcoming “Avengers: Secret […",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2287301727.jpg"
+    },
+    {
+      "title": "Second ‘Narnia’ Trailer Sparks Backlash Over Meryl Streep’s Aslan",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/narnia-trailer-fan-fury-meryl-streep-aslan-1236778990/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-17T03:57:04Z",
+      "summary": "A fan petition calls on Netflix to recast the lion with a male actor after the second look at Greta Gerwig's 'The Magician's Nephew' hit the internet.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "‘Survivor’: All 49 Winners Who Outwitted, Outplayed and Outlasted Their Competition",
+      "link": "https://www.hollywoodreporter.com/lists/survivor-all-winners-list/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-17T03:54:57Z",
+      "summary": "The Hollywood Reporter has gathered together the full slate of former castaways who have won the show.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "‘Survivor’ Season 51 Finale Crowns First Open Era Winner After Historic Fire-Making Showdown",
+      "link": "https://www.hollywoodreporter.com/tv/tv-features/survivor-season-51-finale-winner-1236778848/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-17T03:42:37Z",
+      "summary": "An improbable immunity win upended the endgame before three finalists with vastly different approaches to gameplay made their case for $1 million.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Sing \"Yesterday\" for Me's Kei Toume Launches New Aranagi-sama Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/sing-yesterday-for-me-kei-toume-launches-new-aranagi-sama-manga/.244910",
+      "source": "Anime News Network",
+      "published": "2026-12-17T03:41:30Z",
+      "summary": "Manga is serialization of earlier 1-shot published in 2016",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Real Account's Okushō Launches Duel Masters Loop Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/real-account-okusho-launches-duel-masters-loop-manga/.244907",
+      "source": "Anime News Network",
+      "published": "2026-12-17T03:37:24Z",
+      "summary": "Story of boy who travels in time from 2027 to Duel Master's launch in 2002",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "'Would you like to be a tanuki?' TV Anime Unveils Main Cast Members, July 2027 Debut",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/would-you-like-to-be-a-tanuki-tv-anime-unveils-main-cast-members-july-2027-debut/.244855",
+      "source": "Anime News Network",
+      "published": "2026-12-17T03:00:00Z",
+      "summary": "Shōgo Yano, Sayumi Suzushiro star in Nippon Animation series",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Javier Bardem’s ‘The Beloved’ and Cannes Winner ‘Minotaur’ to Bookend India’s Ajanta-Ellora Festival (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/festivals/javier-bardem-beloved-india-ajanta-ellora-festival-1236976806/",
+      "source": "Variety",
+      "published": "2026-12-17T02:30:00Z",
+      "summary": "Rodrigo Sorogoyen’s “The Beloved,” starring Javier Bardem, will open the 12th Ajanta-Ellora International Film Festival (AIFF) in the western Indian state of Maharashtra, with Andrey Zvyagintsev’s Cannes Grand Prix winner “Minotaur” set as the closing film. The festival will run Jan. 20–24, 2027, in Chhatrapati Sambhajinagar, the city formerly known as Auran…",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/08/The-Beloved.jpg"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Director Says It’s ‘Not a Safe Movie’ and Was ‘Made’ for Fans: ‘Form Your Own Opinions. Get Angry. Argue. Take Ownership’",
+      "link": "https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/",
+      "source": "Variety",
+      "published": "2026-12-17T02:22:58Z",
+      "summary": "“Avengers: Doomsday” director Joe Russo is telling fans to “form your own opinion” on the Marvel tentpole, which hits theaters Friday, following a slew of less-than-positive reviews. “‘Avengers: Doomsday’ is not a safe movie,” began Russo. “My brother and I didn’t come back for safe. And that’s not why you’re here tonight — you didn’t […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/DOM3250_comp_FRA_v0177.1050.jpeg"
+    },
+    {
+      "title": "‘Doomsday’ Explosion: How Did Marvel Studios Ignite the Box Office After Fatigue Debate?",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-dune-part-three-dunesday-1236778758/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-17T01:41:39Z",
+      "summary": "Warner Bros.' 'Dune: Part Three' also opens theatrically as the industry prepares for Dunesday's record-setting weekend.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Gal Guardians: Servants of the Dark Game Gets Switch 2 Version in 2027",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/gal-guardians-servants-of-the-dark-game-gets-switch-2-version-in-2027/.244823",
+      "source": "Anime News Network",
+      "published": "2026-12-17T01:00:00Z",
+      "summary": "New edition adds local, online co-op for 1 copy",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Howard Stanton Ex, Former Movie Gaffer, Dies at 95",
+      "link": "https://variety.com/2026/film/news/howard-stanton-ex-dead-movie-gaffer-1236977200/",
+      "source": "Variety",
+      "published": "2026-12-17T00:55:59Z",
+      "summary": "Howard Stanton Ex, a former gaffer and lighting director, died Nov. 30 in Prescott Valley, Arizona. He was 95. Ex was born in Chicago, Illinois, on Nov. 14, 1931. As a member of the industry for over 40 years, he worked in the camera and electrical department as a gaffer. He worked directly with directors […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Image-7.jpg"
+    },
+    {
+      "title": "Clark Gable Resurrected by AI to Star in Microdrama; Actor’s Son Defends the Choice: ‘A Great Way to Keep My Father’s Legacy Alive’",
+      "link": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
+      "source": "Variety",
+      "published": "2026-12-17T00:48:10Z",
+      "summary": "Clark Gable, the actor known as the “King of Hollywood” who died in 1960, will posthumously star in a new microdrama thanks to AI — a decision his son, John Clark Gable, believes will let a new generation “get to know” the star. “I think my dad would be honored that we’re bringing him back […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/11/Clark-Gable-Gone-with-the-Wind.jpg"
+    },
+    {
+      "title": "Film Independent Will ‘Not Be Programming’ Screenings at LACMA’s New Steve Tisch Theater Amid Epstein Connection",
+      "link": "https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/",
+      "source": "Variety",
+      "published": "2026-12-17T00:24:43Z",
+      "summary": "Film Independent will not be programming the new Steve Tisch Theater at the Los Angeles Museum of Art “as previously planned,” the organization confirmed Wednesday. The change in plans comes after further details about Tisch’s association with Jeffrey Epstein were recently reported. “In support of our artists and community, we are currently working with LACM…",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2025/06/Screenshot-2025-06-29-at-12.47.04 PM.png"
+    },
+    {
+      "title": "Five Things to Know About the States’ Lawsuit Against the AI Giants",
+      "link": "https://www.hollywoodreporter.com/business/digital/states-sue-ag-ai-companies-why-1236778944/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-17T00:18:08Z",
+      "summary": "What it can stop, what it can’t.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "CAA Promotes 29 to Agent and Executive Roles",
+      "link": "https://variety.com/2026/film/news/caa-agent-executive-promotions-1236977332/",
+      "source": "Variety",
+      "published": "2026-12-17T00:00:36Z",
+      "summary": "Creative Artists Agency has promoted 29 Elevate trainees to agent or executive roles. CAA Elevate is the agency’s next-generation training and practical development curriculum. Those making the jump are Matthew Bevan, Noah Bryles, Mackenzie Capetillo, Oscar Chalmers, Helen Cho, Julie Cohen, Julianna Coyle, Enzo Dallaglio, Rebecca Dawes, Connie Deng, Andrew D…",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/1405689461.jpg"
+    },
+    {
+      "title": "Mari Okazaki's Suppli Manga Gets Crossover Sequel 1-Shot with Uber Eats",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/mari-okazaki-suppli-manga-gets-crossover-sequel-1-shot-with-uber-eats/.244785",
+      "source": "Anime News Network",
+      "published": "2026-12-17T00:00:00Z",
+      "summary": "Manga set after events of original story",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Sinks to MCU’s Lowest Rotten Tomatoes Score Ever at 45% on Night Before First Showtimes",
+      "link": "https://variety.com/2026/film/news/avengers-doomsday-mcu-lowest-rotten-tomatoes-score-1236977243/",
+      "source": "Variety",
+      "published": "2026-12-16T23:45:09Z",
+      "summary": "“Avengers: Doomsday” is already making history for the Marvel Cinematic Universe ahead of opening in theaters, albeit not in the way Marvel Studios was probably hoping. The comic book tentpole’s Rotten Tomatoes score has sunk to a 45% on the eve of Thursday preview screenings, making “Doomsday” the MCU’s lowest-rated movie ever on the popular […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD020-e1797462889485.jpg"
+    },
+    {
+      "title": "How ‘I Play Rocky’ Recreates Rocky’s Apartment and Iconic Jacket, and Peter Farrelly on Why the Ending Was His Biggest Challenge",
+      "link": "https://variety.com/2026/artisans/features/i-play-rocky-recreated-rocky-peter-farrelly-1236977089/",
+      "source": "Variety",
+      "published": "2026-12-16T23:26:10Z",
+      "summary": "Very little behind-the-scenes footage or photography existed of the 1977 film “Rocky.” That made the job of “I Play Rocky’s” department heads a little more challenging, especially for the film’s costume designer Amy Roth, who said that the original film didn’t even have a costume designer. Roth took another approach: “Recreating this iconic look — […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/i-play-rocky-IPR-08784_RC1_rgb.jpg"
+    },
+    {
+      "title": "Taiyo Matsumoto Launches New Mukashi no Hanashi Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/taiyo-matsumoto-launches-new-mukashi-no-hanashi-manga/.244872",
+      "source": "Anime News Network",
+      "published": "2026-12-16T23:00:00Z",
+      "summary": "Mukashi no Hanashi Series: Ai no Eigatachi launched on December 11",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "This 4D Sound Resort in Costa Rica Has All the Makings of Hollywood’s Next Hot Spot",
+      "link": "https://www.hollywoodreporter.com/lifestyle/shopping/the-vessyl-costa-rica-4d-sound-wellness-resort-review-guide-1236778086/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-16T22:44:23Z",
+      "summary": "After pioneering the modern CBD movement — bringing THC's non-intoxicating sibling from America's fringes into the mainstream — Josh Stanley is onto his next frontier: The Vessyl.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Shield Hero Creator Yusagi Aneko Launches New Manga",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/shield-hero-creator-yusagi-aneko-launches-new-manga/.244849",
+      "source": "Anime News Network",
+      "published": "2026-12-16T22:00:00Z",
+      "summary": "Artists Ena Shirakaba, Butakara work on Gacha kara Hajimeru Gendai Dungeon manga",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Michael McKean Joins Edie Falco in Fox Legal Drama ‘Katie Greaves’",
+      "link": "https://variety.com/2026/tv/news/michael-mckean-edie-falco-fox-katie-greaves-1236977087/",
+      "source": "Variety",
+      "published": "2026-12-16T22:00:00Z",
+      "summary": "Michael McKean has joined the cast of the upcoming Fox drama series “Katie Greaves,” Variety has learned. The series was announced back in September with Edie Falco set to play the title role. It will debut during the 2027-2028 broadcast season. The official logline states that the show centers on “a whip-smart, fiercely committed attorney […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Michael-McKean-2025-by-Manfred-Baumann-03-e1797451475719.jpg"
+    },
+    {
+      "title": "Michael McKean Boards Fox Drama ‘Katie Greaves’ for 2027-28 Season",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/michael-mckean-fox-drama-katie-greaves-1236778657/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-16T22:00:00Z",
+      "summary": "The 'Better Call Saul' and 'Spinal Tap' star joins Edie Falco in the series.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Isa Briones, Chris Perfetti, Susannah Flood to Star in ‘Gloria’ on Broadway",
+      "link": "https://www.hollywoodreporter.com/lifestyle/arts/isa-briones-chris-perfetti-susannah-flood-gloria-broadway-1236778800/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-16T21:56:41Z",
+      "summary": "The Branden Jacobs-Jenkins play centers on a ruthless assistants at a New York magazine.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Epstein Fallout at LACMA: Museum’s Partners Exit New Steve Tisch Theater (Exclusive)",
+      "link": "https://www.hollywoodreporter.com/lifestyle/arts/epstein-fallout-at-lacma-museum-steve-tisch-theater-1236778809/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-16T21:53:10Z",
+      "summary": "The Oscar-winning producer and LACMA board member had donated $20 million for naming rights to the new venue. Now, amid revelations about Tisch’s association with the late sex trafficker, Film Independent and fashion brand Miu Miu, which has a women’s programming initiative, have pulled out.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Crichton Estate Sues for Millions in ‘ER’ Profits, Widening Battle With Warner Bros.",
+      "link": "https://variety.com/2026/tv/news/crichton-estate-er-profits-lawsuit-1236977164/",
+      "source": "Variety",
+      "published": "2026-12-16T21:41:34Z",
+      "summary": "The estate of Michael Crichton filed a lawsuit Wednesday accusing Warner Bros. of failing to pay millions of dollars in profit participation on “ER.” The suit, filed in Los Angeles Superior Court, comes as WBTV continues to fight with the estate over “The Pitt,” which the estate alleges is an unauthorized knockoff of “ER.” The […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2023/12/TSDERRR_NB005.jpg"
+    },
+    {
+      "title": "HBO’s ‘Harry Potter’ Enchants London With Magical World Premiere as Crowd Cheers for Paapa Essiedu’s Snape",
+      "link": "https://variety.com/2026/tv/global/harry-potter-london-premiere-paapa-essiedu-snape-1236973705/",
+      "source": "Variety",
+      "published": "2026-12-16T21:31:42Z",
+      "summary": "HBO’s “Harry Potter” cast a spell over a rainy London on Wednesday night as the series’ actors and creative team — including the new Harry himself, Dominic McLaughlin — descended upon Leicester Square for the premiere. The series received an enthusiastic reception inside the Odeon Luxe cinema, with the crowd erupting into cheers several times […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2310206154.jpg"
+    },
+    {
+      "title": "Chama Launches New Manga Based on Shinkoshoto's Light Novels",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-16/chama-launches-new-manga-based-on-shinkoshoto-light-novels/.244871",
+      "source": "Anime News Network",
       "published": "2026-12-16T21:00:00Z",
-      "summary": "Jeon Do-yeon, the star of Lee Chang-dong’s “Possible Love,” will receive the Desert Palm Achievement Award (Actress) at the Palm Springs International Film Awards. Directed by Lee Chang-dong, the Netflix South Korean drama follows two married couples who cross paths while making a documentary, forcing them to confront their different lives and hidden desires…",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/jeon-do-yeon.jpg"
-    },
-    {
-      "title": "Pixar Honored as PETA’s 2026 Company of the Year After ‘Hoppers,’ ‘Toy Story 5’ (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/pixar-named-peta-2026-company-of-the-year-hoppers-toy-story-1236778607/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T20:49:36Z",
-      "summary": "\"Pixar has shown millions of young viewers that every animal is someone,\" notes the nonprofit.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Jimmy Kimmel Extends ABC Deal for One Year — With Budget Cuts",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/jimmy-kimmel-live-extends-abc-deal-with-budget-cuts-1236778701/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T20:48:41Z",
-      "summary": "The arrangement with Disney will include no new summer episodes and other cost-cutting measures for 'Jimmy Kimmel Live!'",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Universal TV Alternative Studio Head Toby Gorman Departing in 2027",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/toby-gorman-leaving-universal-tv-alternative-studio-1236778686/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T20:31:50Z",
-      "summary": "He has led the unscripted studio for the past seven years.",
-      "category": "movies",
+      "summary": "Manga adaptation of Tsuihōsareta Saikyō Kenja wa Jibun ga Saikyō da to Kizukanai launched on Tuesday",
+      "category": "anime",
       "image": ""
     },
     {
@@ -56,48 +299,12 @@
       "image": "https://variety.com/wp-content/uploads/2023/04/Toby_Gorman_3_2022_Maarten-de-Boer-Universal-Studio-Group-copy-e1797452073827.jpg"
     },
     {
-      "title": "Doechii’s Team on Gotye’s Lawsuit: It’s Not Our Fault",
-      "link": "https://www.hollywoodreporter.com/music/music-industry-news/doechii-gotye-anxiety-lawsuit-somebody-that-i-used-to-know-1236778576/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T20:10:31Z",
-      "summary": "The rapper’s management says that they weren’t aware of clearance issues for “Somebody That I Used to Know” on “Anxiety,” and placed the blame on licensing agency DMG and Capitol Records, which says it’s “working” on the issue.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "‘The Gilded Age’ Stars Morgan Spector and Carrie Coon Discuss Their Difficult Road Back Together Heading Into Finale",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-morgan-spector-carrie-coon-george-bertha-s4-1236778660/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T20:06:13Z",
-      "summary": "The actors who play George and Bertha, respectively, on the hit HBO series unpack that ending to the penultimate episode of season four. \"I do think it took both of them kind of losing everything,\" says Spector.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "‘I’m Still Here’ Star Selton Mello to Direct ‘El Tiempo de las Cosas,’ Starring Alongside ‘Puan’ Co-Director Maria Alché (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/global/im-still-here-selton-mello-tiempo-de-las-cosas-maria-alche-1236976573/",
-      "source": "Variety",
-      "published": "2026-12-16T20:02:13Z",
-      "summary": "Brazilian household name Selton Mello, who starred in Walter Salles’s Oscar-winning “I’m Still Here,” is set to direct his fourth feature film, “El Tiempo de las Cosas” (“The Time of Things”). The film will be entirely shot in Buenos Aires and see Mello share the screen with Argentinian actor-director Maria Alché (“Puan,” “The Holy Girl”). […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/VARIETY-SIZING-44.png"
-    },
-    {
       "title": "Koei Tecmo Announces Romance of the Three Kingdoms 15 Game",
       "link": "https://www.animenewsnetwork.com/news/2026-12-16/koei-tecmo-announces-romance-of-the-three-kingdoms-15-game/.244852",
       "source": "Anime News Network",
       "published": "2026-12-16T20:00:00Z",
       "summary": "Game announced to commemorate franchise's 40th anniversary",
       "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Queen Latifah Returns as American Music Awards Host",
-      "link": "https://www.hollywoodreporter.com/music/music-news/queen-latifah-american-music-awards-host-2027-1236778664/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T19:56:27Z",
-      "summary": "The show takes place on May 30 in Las Vegas and airs live on CBS and Paramount+.",
-      "category": "movies",
       "image": ""
     },
     {
@@ -110,69 +317,6 @@
       "image": ""
     },
     {
-      "title": "‘The View’ Hosts and Charles Barkley Make Up Over Text Messages After “Bitter Women” Dig",
-      "link": "https://www.hollywoodreporter.com/news/general-news/the-view-reconcile-charles-barkley-bitter-women-comment-1236776740/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T19:17:32Z",
-      "summary": "He professed his love for the show's co-hosts after they responded to the NBA Hall of Famer's podcast jab and Shaquille O'Neal's headlock intervention.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Gersh Signs ‘Club Kid’ Breakout Saturn Risin9 (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/news/gersh-signs-saturn-risin9-club-kid-1236976935/",
-      "source": "Variety",
-      "published": "2026-12-16T19:09:30Z",
-      "summary": "Gersh has signed musician and “Club Kid” breakout star Saturn Risin9 for representation in all areas, Variety can exclusively reveal. The agency will also represent Risin9’s newly formed production banner SR9 Productions, through which she will develop scripted and unscripted projects for TV and film. Risin9 recently made her big-screen debut in “Club Kid” a…",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-16-Dec-2026-10-53-AM-1166.jpg"
-    },
-    {
-      "title": "Lucasfilm Settles ‘Star Wars: The Acolyte’ Producer Lawsuit",
-      "link": "https://www.hollywoodreporter.com/business/business-news/lucasfilm-settles-lawsuit-star-wars-acolyte-exec-producer-shuffle-1236778622/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T19:09:27Z",
-      "summary": "Karyn McCarthy accused Lucasfilm of breach of contract after it allegedly reneged on a deal for her to produce the show, causing her to miss out on a lucrative opportunity involving an Apple TV+ series.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "‘Dying to Love,’ Starring Vanessa Paradis, Sells to North America Ahead of Berlinale Premiere (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/global/dying-to-love-vanessa-paradis-north-america-berlinale-1236976899/",
-      "source": "Variety",
-      "published": "2026-12-16T19:05:33Z",
-      "summary": "Altered Innocence has acquired all North American rights to Yann Gonzalez’s third feature film “Dying to Love,” which has its world premiere as the opening night film of Berlinale’s Panorama section. The film will have a theatrical release summer 2027. The film stars Vanessa Paradis, who previously collaborated with Gonzalez on his Cannes Competition film [……",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Dying-to-Love.jpg"
-    },
-    {
-      "title": "Sebastian Stan, Craig Gillespie Tackling Volodymyr Zelenskyy Movie (Exclusive)",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/sebastian-stan-volodymyr-zelenskyy-movie-1236777875/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T18:46:35Z",
-      "summary": "Stan would play the Ukrainian president in a movie that would be produced by Rideback.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "New Celine Dion Doc to Chronicle Pop Icon’s Return to the Stage Following Stiff Person Syndrome Diagnosis",
-      "link": "https://www.hollywoodreporter.com/music/film-tv-music-news/celine-dion-comeback-documentary-announced-1236778439/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-16T18:46:04Z",
-      "summary": "'Celine Dion: I Will Go On,' directed by Irene Taylor, follows Taylor's revealing 2024 doc 'I Am: Celine Dion.'",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Why the Lucas Museum Leaned Into Rarities Like ‘Star Wars Detours’ Along with Experimental Films and Docs to Program Its Two Movie Theaters",
-      "link": "https://variety.com/2026/film/features/lucas-museum-star-wars-detours-film-program-theaters-1236975776/",
-      "source": "Variety",
-      "published": "2026-12-16T18:30:00Z",
-      "summary": "George Lucas and movies are practically synonymous. But his new Lucas Museum of Narrative Art in Los Angeles tells a bigger story, featuring priceless Star Wars props and vehicles alongside paintings, sculptures and drawings. So how does the museum connect this vast collection to the world of film? On the ground floor are two 294-seat […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Robert-Flaherty-Theater-photo-by-Lou-Caltabiano.jpg"
-    },
-    {
       "title": "Dropout’s ‘Dimension 20’ Sets ‘Heroless’ Season: Mainly First-Timer Cast, Trailer and Release Date Revealed (EXCLUSIVE)",
       "link": "https://variety.com/2026/tv/news/dimension-20-heroless-cast-release-date-trailer-1236975330/",
       "source": "Variety",
@@ -180,15 +324,6 @@
       "summary": "Dropout’s popular Dungeons & Dragons actual-play TV series “Dimension 20” has unveiled the cast, trailer and release date for its next season, “Heroless.” The new batch of six episodes will debut Jan. 13 on the comedy streaming service and roll out installments weekly on Mondays. “Heroless” will feature regular “Dimension 20” game master Brennan Lee […]",
       "category": "tv",
       "image": "https://variety.com/wp-content/uploads/2026/12/Dimension-20-Heroless.jpg"
-    },
-    {
-      "title": "‘The Odyssey,’ ‘Michael’ and ‘I Play Rocky’ Among Artios Awards Film Nominees",
-      "link": "https://variety.com/2026/artisans/awards/artios-awards-film-nominees-2027-full-list-1236976818/",
-      "source": "Variety",
-      "published": "2026-12-16T18:20:42Z",
-      "summary": "The casting directors behind “The Odyssey,” “Michael” and “I Play Rocky” are among those leading the 2027 Artios Awards nominations. The ceremonies will be held in Los Angeles, New York City and London on Feb. 18. In the studio or independent feature drama category, “Club Kid” and “Backrooms” were nominated. The casting directors behind Netflix’s […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/PattinsonOdyssey.jpg"
     },
     {
       "title": "Author Haruka Kaburagi Dies",
@@ -225,69 +360,6 @@
       "summary": "Miranda Cosgrove has been cast in “Happy Jack,” AMC’s upcoming multi-cam sitcom starring Charlie Sheen and Martin Sheen. Cosgrove will play Kate Chambers, Jack’s (Charlie) youngest daughter. According to the official character description, “it’s hard to tell who’s the parent. Ivy League-educated and very type-A, Kate runs her father’s hard seltzer company an…",
       "category": "tv",
       "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2240522023.jpg"
-    },
-    {
-      "title": "Avantris Entertainment Has Surpassed Critical Role in YouTube Subscribers — Here’s What Comes Next for the D&D-Inspired Company",
-      "link": "https://variety.com/2026/gaming/news/legends-of-avantris-3-million-subscribers-new-projects-1236967155/",
-      "source": "Variety",
-      "published": "2026-12-16T17:04:57Z",
-      "summary": "Last month, Avantris Entertainment surpassed three million followers across its social media accounts. If you’re not familiar with the Dungeons & Dragons actual-play content community, comprised of staples like Critical Role and Dropout’s “Dimension 20,” you are likely still unfamiliar with the brand — but those in the entertainment industry should add it to…",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Avantris.jpg"
-    },
-    {
-      "title": "Bisan Owda’s Sundance Gaza Doc ‘The Storyteller’ Boarded by Dogwoof (EXCLUSIVE)",
-      "link": "https://variety.com/2026/film/global/bisan-owda-sundance-gaza-doc-the-storyteller-dogwoof-1236976672/",
-      "source": "Variety",
-      "published": "2026-12-16T17:00:13Z",
-      "summary": "Dogwoof has acquired sales rights for Watermelon Pictures’ “The Storyteller,” the feature directorial debut of Peabody and Emmy Award-winning Palestinian journalist, filmmaker and activist Bisan Owda. The film will screen in the World Cinema Documentary section at the Sundance Film Festival. As Israel’s military operation in Gaza ramps up, 25-year-old Owda c…",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/The-Storyteller.jpg"
-    },
-    {
-      "title": "Olivia Wilde and Los Javis Agree ’The Invite’ Ends with a Break-Up as They Discuss Love, ‘La Bola Negra’ and More",
-      "link": "https://variety.com/2026/film/features/olivia-wilde-los-javis-the-invite-la-bola-negra-1236975797/",
-      "source": "Variety",
-      "published": "2026-12-16T17:00:00Z",
-      "summary": "As they sit down for a conversation, Olivia Wilde tells Javier Ambrossi and Javier Calvo — the co-directors known as Los Javis — that she watched their film “La Bola Negra” alone with a glass of great rioja: “I suddenly levitated into the movie.” Wilde says she connected with the passion and artistry with which […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Olivia-Wilde-Los-Javis-Directors-on-Directors-UPDATED-2.jpg"
-    },
-    {
-      "title": "Taylor Swift, Guitarricadelafuente and Ludwig Göransson Lead Society of Composers & Lyricists Awards Nominations",
-      "link": "https://variety.com/2026/artisans/news/society-of-composers-lyricists-awards-nominations-2027-1236976555/",
-      "source": "Variety",
-      "published": "2026-12-16T17:00:00Z",
-      "summary": "Taylor Swift, Guitarricadelafuente and Ludwig Göransson SCL Awards nominations. Swift was nominated in the outstanding original song for a comedy or musical category for “I Knew It, I Knew You” from “Toy Story 5.” Guitarricadelafuente was nominated alongside Raul Refree for “La Nieve” from “La Bola Negra,” and Göransson’s score for “The Odyssey” was also […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/scl.jpg"
-    },
-    {
-      "title": "Charles Rivkin to Remain Hollywood’s Top Lobbyist for Two More Years at MPA",
-      "link": "https://variety.com/2026/film/news/charles-rivkin-mpa-hollywood-top-lobbyist-renewal-1236975799/",
-      "source": "Variety",
-      "published": "2026-12-16T17:00:00Z",
-      "summary": "Charles Rivkin has agreed to a two-year extension as chairman and CEO of the Motion Picture Association, signing on for another term as Hollywood’s top lobbyist. Rivkin, 64, agreed to a shorter term than his last contract renewal, a three-year extension reached in 2024, suggesting that he may move on at the end of 2028. […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2022/03/MPAA-CEO-Charlesv-Rivkin.jpg"
-    },
-    {
-      "title": "CAA Signs NASCAR Racer, Model Toni Breidinger",
-      "link": "https://variety.com/2026/tv/news/caa-nascar-racer-model-toni-breidinger-1236973765/",
-      "source": "Variety",
-      "published": "2026-12-16T17:00:00Z",
-      "summary": "CAA has signed Toni Briedinger, a pioneering NASCAR racer and model, in a new representation pact. Breidinger, 27 years old, has been racing since she was nine, starting off in go-karts before moving to open-wheel competition and, subsequently, NASCAR, by age 21. She was raised alongside a twin sister in California, where she grew interested […]",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Toni_White_Suit_Headshot_1_Official-e1797441684110.png"
-    },
-    {
-      "title": "‘Harry Potter’ HBO Premiere Draws Trans Rights Protesters Over J.K. Rowling’s Views: ‘Stop Funding Rowling’s Hate’",
-      "link": "https://variety.com/2026/tv/global/harry-potter-premiere-trans-rights-protesters-jk-rowling-1236973737/",
-      "source": "Variety",
-      "published": "2026-12-16T16:59:43Z",
-      "summary": "The world premiere of HBO’s new “Harry Potter” series on Wednesday night drew trans rights protesters over author J.K. Rowling’s controversial views on gender. Even before the red carpet opened, a small but loud group of protesters had gathered at the top of Leicester Square. As security looked on, a group of six that grew […]",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/IMG_6375-rotated.jpeg"
     },
     {
       "title": "The Greatest Magicmaster's Retirement Plan Anime's 1st Trailer Reveals New Cast Member, April 2027 Debut",
@@ -380,7 +452,7 @@
       "image": ""
     },
     {
-      "title": "Viz Media Licenses Oreco Tachibana's The Warrior Maiden and the Thunder Emperor Manga",
+      "title": "Viz Media Licenses Oreco Tachibana's The Warrior Maiden and the Thunder Emperor Manga (Updated)",
       "link": "https://www.animenewsnetwork.com/news/2026-12-15/viz-media-licenses-oreco-tachibana-the-warrior-maiden-and-the-thunder-emperor-manga/.244787",
       "source": "Anime News Network",
       "published": "2026-12-16T00:00:00Z",
@@ -547,78 +619,6 @@
       "source": "Anime News Network",
       "published": "2026-12-14T22:30:00Z",
       "summary": "ICEx perform theme song \"Night Hero\"",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Tokyopop's Manga Quest Imprint Educational Licenses Dangerous Beasts, The Great Depression and WWII, 1 More Title",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/tokyopop-manga-quest-imprint-educational-licenses-dangerous-beasts-the-great-depression-and-wwii-1-/.244784",
-      "source": "Anime News Network",
-      "published": "2026-12-14T22:00:00Z",
-      "summary": "Also: Math Adventures for Grades 5–6: The Fun Way to Learn About Fractions, Decimals, and More!",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Kono Manga ga Sugoi! Editors Unveil Full List of Top 2027 Manga",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/kono-manga-ga-sugoi-editors-unveil-full-list-of-top-2027-manga/.244728",
-      "source": "Anime News Network",
-      "published": "2026-12-14T21:00:00Z",
-      "summary": "Top 20 include Hitoner , The Journey of a Dark Elf with Fading Powers , Not Quite Love , Oh My Panda! , more",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Jujutsu Kaisen Manga Gets 6th Stage Play in April 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/jujutsu-kaisen-manga-gets-6th-stage-play-in-april-2027/.244765",
-      "source": "Anime News Network",
-      "published": "2026-12-14T20:00:00Z",
-      "summary": "Sequel of \"Shibuya Incident\" arc stage play to run in Osaka, Tokyo",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "BRADIO Band Suspend Activities by End of 2027",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/bradio-band-suspend-activities-by-end-of-2027/.244764",
-      "source": "Anime News Network",
-      "published": "2026-12-14T19:00:00Z",
-      "summary": "Band performed theme songs for Yu-Gi-Oh! Go Rush!!, Death Parade , more anime",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Man Arrested After Self-Inflicted Injury Incident at Tokyo's Comitia Convention",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/man-arrested-after-self-inflicted-injury-incident-at-tokyo-comitia-convention/.244745",
-      "source": "Anime News Network",
-      "published": "2026-12-14T18:15:00Z",
-      "summary": "Comitia reported no other individuals were injured in incident on Sunday",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Walking Home with You Anime Reveals Teaser Trailer, Main Cast, Staff",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/walking-home-with-you-anime-reveals-teaser-trailer-main-cast-staff/.244778",
-      "source": "Anime News Network",
-      "published": "2026-12-14T17:36:40Z",
-      "summary": "Anime stars Konomi Kohara as Naoki, Junya Enoki as Shun",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "KOCCA Survey Reveals 72.7% of Koreans Read Webtoons at Least Once a Week",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/kocca-survey-reveals-72.7-percent-of-koreans-read-webtoons-at-least-once-a-week/.244768",
-      "source": "Anime News Network",
-      "published": "2026-12-14T17:15:00Z",
-      "summary": "Share of respondents who read print comics at least once a week also rose from last year to 38.3%",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Japan's Video Game Rankings, November 30-December 6",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-14/japan-video-game-rankings-november-30-december-6/.244737",
-      "source": "Anime News Network",
-      "published": "2026-12-14T16:15:00Z",
-      "summary": "Dragon Quest Monsters: The Withered World for Switch 2, Switch debut at #1, #2, respectively",
       "category": "anime",
       "image": ""
     }
