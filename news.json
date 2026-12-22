@@ -1,12 +1,255 @@
 {
-  "updated_at": "2026-12-22T00:37:29Z",
+  "updated_at": "2026-12-22T14:03:18Z",
   "items": [
     {
-      "title": "Britney Spears Responds to ‘Timberlake’ Docuseries, Asks for People to “Leave Justin Alone”",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/britney-spears-justin-timberlake-doc-response-1236781762/",
+      "title": "‘Jumanji: Open World’ Review: The Fifth ‘Jumanji’ Movie Replays the Body-Swap Hijinks of the Previous Two Films, to More Frivolously Empty Effect",
+      "link": "https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726/",
+      "source": "Variety",
+      "published": "2026-12-22T14:00:34Z",
+      "summary": "\"Open World\" is the third Jumanji film that’s essentially an overelaborate body-swap comedy — \"Freaky Friday\" times four, with the added insult that none of the actors does an especially ingenious job of imitating the person who’s using them as an avatar.",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Jul-2026-06-05-PM-7281.webp"
+    },
+    {
+      "title": "Netflix Hit Brazilian Show ‘Grifters’ Renewed for Season 2 as Streamer CEO Ted Sarandos Is ‘Scammed’ by Cast in Promotional Video (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/global/netflix-brazilan-hit-grifters-renewed-ted-sarandos-scammed-1236982334/",
+      "source": "Variety",
+      "published": "2026-12-22T14:00:01Z",
+      "summary": "Following a whopping six million views in its first week on Netflix, an all-time record for a Netflix Brazilian show, “Grifters” has been renewed for a second season at the major American streamer. Soon after its global premiere on Dec. 9, the series shot to No. 1 on the Netflix global non-English Show list and […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/VARIETY-SIZING-46.png"
+    },
+    {
+      "title": "Beau Willimon to Receive WGA East’s Richard B. Jablow Award for Devoted Service (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/beau-willimon-honored-79th-annual-writers-guild-awards-1236981628/",
+      "source": "Variety",
+      "published": "2026-12-22T14:00:00Z",
+      "summary": "The Writers Guild of America East will present Beau Willimon with the Richard B. Jablow Award for Devoted Service to the Guild during the 79th annual WGA ceremony in February. The award was created in honor of Richard B. Jablow, who helped found the WGAE, authored its constitution and served as its first counsel. The […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2024/04/GettyImages-1424146818-e1712350299755.jpg"
+    },
+    {
+      "title": "‘The Memory of Hair,’ ‘The Human Purge’ Among Six Films Awarded Rotterdam’s Hubert Bals Fund Grants",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/rotterdam-iffr-hubert-bals-fund-film-grants-co-production-1236782078/",
       "source": "The Hollywood Reporter",
-      "published": "2026-12-22T00:05:21Z",
-      "summary": "Spears took to Instagram to defend Timberlake, whom she famously dated from 1999 to 2002, as his docuseries revisiting their relationship, among other things, is rolling out on Apple.",
+      "published": "2026-12-22T14:00:00Z",
+      "summary": "\"Extraordinary filmmaking talent exists everywhere, but the opportunities to bring those stories to the screen remain deeply unequal,\" says HBF head Tamara Tatishvili.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "‘Jumanji: Open Road’ Review: Dwayne Johnson, Jack Black and Kevin Hart in a Franchise Entry That’s More Like a Dead End",
+      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/jumanji-open-road-review-dwayne-johnson-jack-black-1236781325/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-22T14:00:00Z",
+      "summary": "Karen Gillan also returns for this third installment of the hit comedy-fantasy franchise rebooted from the 1995 movie starring Robin Williams.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "‘Harry Potter’ Movies Graphics Duo MinaLima Launching Their Own Original IP ‘An Owl Called Maxwell’ (EXCLUSIVE)",
+      "link": "https://variety.com/2026/film/global/harry-potter-graphics-minalima-original-owl-called-maxwell-1236982397/",
+      "source": "Variety",
+      "published": "2026-12-22T13:52:17Z",
+      "summary": "Miraphora Mina and Eduardo Lima, who make up the MinaLima graphic design duo behind iconic props in the Harry Potter films franchise, are venturing into their first original story, titled “An Owl Called Maxwell: Being the Story of a Knight, a Lost Voice, and the Biggest Tree in New York.” In 2020, they read a […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Owl-Called-Maxwell.jpg"
+    },
+    {
+      "title": "AI-Generated Live-Action Series of The Long Way of the Warrior Webtoon to Launch Globally on December 24",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/ai-generated-live-action-series-of-the-long-way-of-the-warrior-webtoon-to-launch-globally-on-/.245050",
+      "source": "Anime News Network",
+      "published": "2026-12-22T13:15:00Z",
+      "summary": "Sodalive to also produce AI adaptations of other titles such as The Legendary Hero Is an Academy Honors Student , What Happens if a Driver Is Unmarried , more",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Gillian Anderson to Be Honored by London Critics’ Circle",
+      "link": "https://variety.com/2026/film/global/gillian-anderson-london-critics-circle-1236982466/",
+      "source": "Variety",
+      "published": "2026-12-22T12:26:20Z",
+      "summary": "Gillian Anderson will be the recipient of the Dilys Powell Award for Career Excellence at the 47th annual London Critics’ Circle Film Awards, taking place on Feb. 7 at London’s Ham Yard Hotel. Anderson, who has won two Primetime Emmy Awards, two Golden Globes and four Actor Awards, achieved global recognition playing Special Agent Dana […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Gillian-Anderson.jpg"
+    },
+    {
+      "title": "Gillian Anderson to Receive Dilys Powell Career Excellence Honor From London Critics’ Circle",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/gillian-anderson-london-critics-circle-awards-dilys-powell-1236782094/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-22T12:00:00Z",
+      "summary": "\"Anderson has enjoyed an extraordinary career spanning more than three decades, bringing to life some of the most iconic and culturally impactful characters across film, television and theater,\" organizers say.",
+      "category": "tv",
+      "image": ""
+    },
+    {
+      "title": "‘The Bend in the River’ Review: Time Stretches, Skips and Stalls for Five Boomers in a Wise, Bittersweet Reflection on Aging and Acceptance",
+      "link": "https://variety.com/2026/film/news/the-bend-in-the-river-review-1236982359/",
+      "source": "Variety",
+      "published": "2026-12-22T11:45:28Z",
+      "summary": "There’s an inevitable melancholy to any sort of long-term, time-lapse documentary project — like, most famously, Michael Apted’s “7 Up” series — in which filmmakers check in on the same human subjects over a substantial span of years. As we note in close detail how time has aged, altered or withered people who are otherwise […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/14cul-doc-col1-hmcq-articleLarge.avif"
+    },
+    {
+      "title": "European Movie Theater Chain Vue Considers $1.92 Billion Bid as Box Office Surges",
+      "link": "https://variety.com/2026/film/global/vue-bid-box-office-surges-1236982402/",
+      "source": "Variety",
+      "published": "2026-12-22T11:11:36Z",
+      "summary": "Vue, one of the world’s leading movie theater operators, is up for sale with U.S.-based investor Elliott Advisors reported to be among those in discussion with the company about a £1.5 billion ($1.92 billion) bid. Vue has 1,949 screens across 218 sites in eight countries across Europe. Its chief rival is Odeon Cinemas Group, which […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Vue-Cinemas-opening-on-Christmas-Day-in-the-UK-London-1000.jpg"
+    },
+    {
+      "title": "Not Your Typical Reincarnation Story Webcomic Gets TV Anime",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-22/not-your-typical-reincarnation-story-webcomic-gets-tv-anime/.245125",
+      "source": "Anime News Network",
+      "published": "2026-12-22T09:54:18Z",
+      "summary": "Angel Next Door Spoils Me Rotten season 2's Chihiro Kumano helms anime at 100studio × NAMU Animation",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "AI Slop Faces Gen Z Backlash as 53 Percent Reject AI-Generated Content",
+      "link": "https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-22T09:15:42Z",
+      "summary": "Consulting firm Bain & Co. finds \"growing AI polarization\" and \"a love-hate relationship,\" highlighting that \"established media companies’ storytelling legacy gives them an advantage.\"",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Lee Byung-hun’s ‘The Americans’ Reimagining ‘The Koreans,’ Park Seo-joon’s ‘Born Guilty’ Get First Looks From Disney+ and Hulu",
+      "link": "https://variety.com/2026/tv/news/lee-byung-hun-the-koreans-first-look-disney-hulu-1236982339/",
+      "source": "Variety",
+      "published": "2026-12-22T08:18:29Z",
+      "summary": "Disney+ and Hulu have unveiled a first look at “The Koreans,” the Lee Byung-hun-led reworking of FX spy drama “The Americans,” as part of a sizzle reel offering early glimpses of seven Korean titles due in 2027. The reel, which arrived Monday alongside first-look photos, also previews dramas “Born Guilty,” “Code,” “A Man’s Man” and […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/The-Koreans.jpg"
+    },
+    {
+      "title": "Taapsee Pannu, Sakshi Tanwar Lead Anubhav Sinha-Produced Prime Video Cop Drama ‘Baawri’ (EXCLUSIVE)",
+      "link": "https://variety.com/2026/tv/news/taapsee-pannu-sakshi-tanwar-prime-video-cop-drama-baawri-1236981181/",
+      "source": "Variety",
+      "published": "2026-12-22T06:24:00Z",
+      "summary": "Taapsee Pannu and Sakshi Tanwar headline “Baawri,” a Hindi crime drama about a mismatched pair of police officers chasing a spate of suspicious deaths in rural Rajasthan, set to debut on Prime Video on Jan. 8. Anupam Sinha and Maqbool Khan directed the film, which Anubhav Sinha produced through his Benaras Media Works banner, with […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Baawri-poster.jpg"
+    },
+    {
+      "title": "David Corenswet Says ‘Man of Tomorrow’ Will ‘Develop’ Superman and Lex Luthor’s Rivalry: We Get to ‘Take Things a Little Deeper’ and See ‘They’re Not So Different’",
+      "link": "https://variety.com/2026/film/news/david-corenswet-man-of-tomorrow-superman-lex-luthor-rivalry-1236982294/",
+      "source": "Variety",
+      "published": "2026-12-22T05:59:10Z",
+      "summary": "David Corenswet is giving DC fans an update on the forthcoming “Superman” sequel “Man of Tomorrow” and how it will further develop the rivalry — and relationship — between Clark Kent and Lex Luthor. While it’s been known that the follow-up film will focus on the superhero as he’s forced to team up with Luthor […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/superman_4752fc.webp"
+    },
+    {
+      "title": "Liam Neeson Says ‘Taken 4’ Won’t Happen Because ‘We’ve Exhausted the Storyline’ — Unless It Involves His ‘Grandchild’ Being Kidnapped",
+      "link": "https://variety.com/2026/film/news/liam-neeson-taken-4-wont-happen-exhausted-storyline-1236982285/",
+      "source": "Variety",
+      "published": "2026-12-22T05:24:18Z",
+      "summary": "Liam Neeson says another “Taken” film will likely never happen because the central plot has run its course, at least in his opinion. “No, there hasn’t been a conversation,” Neeson told The Direct in a recent interview when asked about the potential revival of the franchise, which concluded 12 years ago with “Taken 3.” “I […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDTAKE_FE010.jpg"
+    },
+    {
+      "title": "Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’",
+      "link": "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
+      "source": "Variety",
+      "published": "2026-12-22T04:33:43Z",
+      "summary": "Jamie Dornan, who is set to star as Aragorn in “Lord of the Rings: The Hunt for Gollum,” recently opened up about his experience filming the eighth film in the Middle-earth franchise — and what it was like to see Ian McKellen, the original Gandalf. While appearing on the “My Life in Movies” show, host […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/The-Christophers-London-Premiere-Arrivals-12-12-12-Special-Screening-Arrivals-1000.jpg"
+    },
+    {
+      "title": "Gene Jankowski, Former CBS President, Dies at 92",
+      "link": "https://www.hollywoodreporter.com/news/general-news/gene-jankowski-former-cbs-president-dead-92-1236781892/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-22T04:30:39Z",
+      "summary": "He ran the network from 1977-89 and helped lead it to No. 1 with hits including 'M*A*S*H' and 'Dallas.'",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "The 30 Best K-pop Songs of 2026",
+      "link": "https://www.hollywoodreporter.com/lists/best-k-pop-songs-2026/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-22T03:35:17Z",
+      "summary": "From BTS' long-awaited return to Yena's catchy surprise hit and Aespa's divine Japanese release, these are the best K-pop songs of 2026, as decided by The Hollywood Reporter's K-pop writer.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "New York Theater Employee Reveals Himself as the Brainchild Behind Hilarious Re-Creation of ‘Avengers: Doomsday’ Post-Credits Scene",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/creator-funny-avengers-doomsday-post-credits-scene-revealed-1236781870/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-22T02:42:20Z",
+      "summary": "\"What began with a few pieces of paper has become a remarkable reminder that even the smallest theaters can make a meaningful impact,\" reads a press release distributed on behalf of Crown City Cinemas.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
+      "link": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/",
+      "source": "Variety",
+      "published": "2026-12-22T02:00:00Z",
+      "summary": "Gene Jankowski, who spent more than a decade as the president of the CBS Broadcast Group and nearly 30 years total at the Eye, died Dec. 15 at his home in Gulf Stream, Florida. He was 92. Jankowski led CBS as it aired two of the most-watched television broadcasts of all time: the “Who Shot […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/Gene-Jankowski-e1797903058533.png"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+      "link": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
+      "source": "Variety",
+      "published": "2026-12-22T01:33:26Z",
+      "summary": "The post-credit scene for “Avengers: Doomsday” has been added to all screenings of the Marvel epic after previously being exclusive to Disney’s PLF format, Infinity Vision. The move comes after some Marvel fans expressed outrage online that they were unable to check out the post-credit scene because there were no Infinity Vision showings in their […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/DOM3250_comp_FRA_v0177.1050.jpeg"
+    },
+    {
+      "title": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
+      "link": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
+      "source": "Anime News Network",
+      "published": "2026-12-22T01:00:00Z",
+      "summary": "Final volume ships on February 18",
+      "category": "anime",
+      "image": ""
+    },
+    {
+      "title": "Richard Portnow, ‘The Sopranos’ Actor, Dies at 79",
+      "link": "https://variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012/",
+      "source": "Variety",
+      "published": "2026-12-22T00:54:33Z",
+      "summary": "Richard Portnow, who most notably appeared on “The Sopranos” as lawyer Harold “Mel” Melvoin, died Sunday in Los Angeles. He was 79. TMZ was first to report the news of Portnow’s death. His official cause of death was not released, though the outlet reported that Portnow died by suicide at his West Hollywood home. “We […]",
+      "category": "tv",
+      "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1137004610.jpg"
+    },
+    {
+      "title": "‘Avengers: Doomsday’ Post-Credits Scene Added to All Showings After Fan Pushback",
+      "link": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-post-credits-scene-added-all-screens-plf-1236781767/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-22T00:48:03Z",
+      "summary": "The record-breaking film's final moment was only included for Infinity Vision ticket buyers over the weekend, but Disney has changed its plan: \"We've heard the fans.\"",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "Richard Portnow, Prolific Character Actor Seen on ‘The Sopranos,’ Dies at 79",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/richard-portnow-dead-the-sopranos-actor-79-1236781781/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-22T00:41:35Z",
+      "summary": "The Brooklyn native played attorney Harold Melvoin on the HBO drama during a screen career of more than four decades.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "MrBeast and James Patterson Accused of Using AI in Their Bestselling Book as Pangram Debate Intensifies",
+      "link": "https://www.hollywoodreporter.com/news/general-news/mrbeast-james-patterson-ai-dangerous-games-pangram-wrote-1236781639/",
+      "source": "The Hollywood Reporter",
+      "published": "2026-12-22T00:38:10Z",
+      "summary": "The latest charge, from an independent investigator on social media against bestseller ’The Most Dangerous Games,' extends the issue beyond the literary world. THR has run a Pangram analysis that squares with the account's findings.",
       "category": "movies",
       "image": ""
     },
@@ -38,21 +281,12 @@
       "image": "https://variety.com/wp-content/uploads/2026/11/GettyImages-2304175234.jpg"
     },
     {
-      "title": "Wendi McLendon-Covey Still Gets Paid (Very Little) for Her Cut ‘Magic Mike’ Cameo",
-      "link": "https://www.hollywoodreporter.com/tv/tv-features/wendi-mclendon-covey-cut-magic-mike-scene-1236781622/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-21T22:32:20Z",
-      "summary": "The 'St. Denis Medical' star discusses her rich history with mockumentary, that 'Bridesmaids' reunion at the Oscars and the most amusing residuals check she still gets every once in a while.",
-      "category": "movies",
-      "image": ""
-    },
-    {
       "title": "SAG Actor Awards Predictions 2027: ‘The Odyssey’ and ‘Widow’s Bay’ Lead Early Projections as Penélope Cruz Competes Against Herself",
       "link": "https://variety.com/lists/2027-sag-actor-awards-predictions/",
       "source": "Variety",
       "published": "2026-12-21T22:05:00Z",
       "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys, Grammys and Tony Awards ceremonies, curated by Variety chief awards editor Clayton Davis. The prediction pages reflect the current standings in the race and do not reflect [……",
-      "category": "movies",
+      "category": "tv",
       "image": "https://variety.com/wp-content/uploads/2025/11/TAA-Gold-Text-Black-Background.jpg"
     },
     {
@@ -65,40 +299,13 @@
       "image": ""
     },
     {
-      "title": "Daniel Radcliffe Shuts Down Harry Potter Return in ‘Cursed Child’: “I Don’t Want to Be Harry Again”",
-      "link": "https://www.hollywoodreporter.com/lifestyle/arts/daniel-radcliffe-return-harry-potter-cursed-child-1236781650/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-21T21:58:41Z",
-      "summary": "“[I'm] very, very happy for Tom and Rupert,\" the actor said about his former co-stars, who are reprising their roles in the Broadway production.",
-      "category": "movies",
-      "image": ""
-    },
-    {
       "title": "Inside SAG’s Oscar-Predicting Power: 2,500 Anonymous Nominators, 122,000 Eligible Voters and an Elections Firm Counting the Ballots",
       "link": "https://variety.com/2026/film/awards/sag-actor-awards-voting-best-acting-oscar-predictor-1236981733/",
       "source": "Variety",
       "published": "2026-12-21T21:50:00Z",
       "summary": "There’s usually a moment at an awards show when somebody thanks the accountants. The Oscars have PricewaterhouseCoopers. The Emmys have Ernst & Young. The Grammys have Deloitte. The Golden Globes have KPMG. The Actor Awards Presented by SAG-AFTRA, the ceremony most of us still call the SAG Awards, have something else that no one seems […]",
-      "category": "movies",
+      "category": "tv",
       "image": "https://variety.com/wp-content/uploads/2026/12/ballots.jpg"
-    },
-    {
-      "title": "Peter Sorel, Famed Still Photographer for Motion Pictures, Dies at 88",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/peter-sorel-still-photographer-movie-sets-1236781647/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-21T21:46:24Z",
-      "summary": "A native of Hungary, he shot on the sets of ‘Easy Rider,’ ‘One Flew Over the Cuckoo’s Nest,’ ‘L.A. Confidential,’ ‘The China Syndrome,’ ‘Bugsy,’ ‘Die Hard’ and more.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Writers Guild of Canada Inks Surprise Deal With Producers to Extend Labor Contract",
-      "link": "https://www.hollywoodreporter.com/business/business-news/canadian-screenwriters-producers-extend-labor-deal-1236781653/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-21T21:46:15Z",
-      "summary": "The current Independent Production Agreement was to have expired on Jan. 31, 2027.",
-      "category": "movies",
-      "image": ""
     },
     {
       "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
@@ -110,24 +317,6 @@
       "image": ""
     },
     {
-      "title": "Elon Musk Is Hiding Engagement Numbers on X and “You Really Won’t Like” What He’s Doing Next",
-      "link": "https://www.hollywoodreporter.com/business/digital/x-elon-musk-hiding-engagement-numbers-1236781636/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-21T21:19:42Z",
-      "summary": "The platform's owner says post quality \"is all that should matter,\" but critics see less transparency.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Tom Holland Bashes ‘Spider-Man: Brand New Day’ Test Screenings for Threatening to Make the Movie ‘Horrendous’",
-      "link": "https://variety.com/2026/film/news/tom-holland-spider-man-brand-new-day-test-screenings-horrendous-1236981388/",
-      "source": "Variety",
-      "published": "2026-12-21T21:03:32Z",
-      "summary": "Tom Holland learned to trust his instincts during the making of “Spider-Man: Brand New Day,” a critical and commercial triumph that nearly got derailed by audience test screenings. Speaking to his younger brother Sam on the “Grill Your Guest,” podcast, Holland went into greater detail on the process. “When we watched [director Destin Daniel Cretton’s] […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDSPMA_CO023_0d4581-e1797875876258.jpg"
-    },
-    {
       "title": "RisingJoy, Sockets Partner to Create ‘Micro-Anime’",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
       "source": "Anime News Network",
@@ -135,24 +324,6 @@
       "summary": "Companies aim to release 1st titles internationally in 2027",
       "category": "anime",
       "image": ""
-    },
-    {
-      "title": "Denis Villeneuve Explains Why Robert Pattinson Was His James Bond Pick After Collaborating on ‘Dune’: “He Is Willing to Take Risks”",
-      "link": "https://www.hollywoodreporter.com/movies/movie-news/denis-villeneuve-robert-pattinson-james-bond-dune-1236781578/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-21T20:34:30Z",
-      "summary": "“Robert is an actor who is very playful and who doesn’t operate with fear,” Villeneuve said.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "‘Ebenezer’ Prosthetics, Hair and Makeup Designers Break Down Johnny Depp and the Ghosts’ Looks",
-      "link": "https://variety.com/2026/artisans/news/ebenezer-prosthetics-hair-makeup-johnny-depp-ghosts-1236978937/",
-      "source": "Variety",
-      "published": "2026-12-21T20:12:36Z",
-      "summary": "“Ebenezer” isn’t like any adaptation of Charles Dickens’ “A Christmas Carol” you’ve seen before. The PG-13 take on the holiday classic is genuinely terrifying at times, with a cast of ghostly and ghastly figures led by Johnny Depp in a prosthetic-enhanced Scrooge visage. Director Ti West brought on a prosthetics, hair and makeup team to […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDEBAC_PA012.jpg"
     },
     {
       "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
@@ -173,58 +344,13 @@
       "image": "https://variety.com/wp-content/uploads/2026/12/Bobs-Burgers-Family-Guy-American-Dad.jpg"
     },
     {
-      "title": "‘Family Guy,’ ‘Bob’s Burgers’ and ‘American Dad!’ Set February Returns on Fox",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/family-guy-bobs-burgers-american-dad-2027-premiere-dates-1236781500/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-21T20:00:00Z",
-      "summary": "The final episodes of 'The Simpsons' current season will also air then.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
+      "title": "Skydance’s Makan Delrahim Sets Legal Leadership Team, Says a ‘Top Priority’ Will Be ‘Incorporating AI Into Our Work’",
       "link": "https://variety.com/2026/tv/news/skydance-legal-leadership-team-ai-makan-delrahim-1236981627/",
       "source": "Variety",
       "published": "2026-12-21T19:48:05Z",
       "summary": "Skydance chief legal officer Makan Delrahim, after helping to lead Paramount Global through its massive takeover of Warner Bros. Discovery, has outlined the members of the leadership team for the recently merged company. Delrahim, in a Dec. 18 memo to staff, shared the new structure for the legal organization at Skydance (read it below). He […]",
-      "category": "movies",
+      "category": "tv",
       "image": "https://variety.com/wp-content/uploads/2026/12/Makan-Delrahim.jpg"
-    },
-    {
-      "title": "Glenn Leopold, Writer on ‘The Smurfs’ and Scooby-Doo Shows, Dies at 78",
-      "link": "https://www.hollywoodreporter.com/tv/tv-news/glenn-leopold-dead-smurfs-scooby-doo-hanna-barbera-prowler-1236781503/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-21T19:40:22Z",
-      "summary": "The three-time Emmy nominee also played guitar in the 1970s folk-road band Gunhill Road and co-wrote the cult slasher film ‘The Prowler.’",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "The 11 Buzziest Reality Shows Premiering in 2027",
-      "link": "https://www.hollywoodreporter.com/lists/most-anticipated-reality-tv-shows-2027/",
-      "source": "The Hollywood Reporter",
-      "published": "2026-12-21T19:15:00Z",
-      "summary": "From the return of new favorites to long-running series, these are the most anticipated unscripted shows debuting in the New Year.",
-      "category": "movies",
-      "image": ""
-    },
-    {
-      "title": "‘Titanique’ Live Capture Movie in the Works From Universal, Bleecker Street and LD Entertainment",
-      "link": "https://variety.com/2026/film/news/titanique-musical-live-capture-movie-universal-1236981538/",
-      "source": "Variety",
-      "published": "2026-12-21T19:03:15Z",
-      "summary": "“Titanique” is coming to the big screen. The musical’s live capture rights have been acquired by Universal Pictures Content Group, Bleecker Street’s Crosswalk and LD Entertainment. Crosswalk and LD Entertainment will release the film in North America, and UPCG will handle the majority of international rights. The musical will be filmed in front of live […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2025/12/1-Marla-Mindelle-in-the-Off-Broadway-production-of-TITANIQUE-c-Chad-David-Kraus-493.jpg"
-    },
-    {
-      "title": "Ben Affleck Says Lawyers Told Him to ‘Take All the AI Out’ of His ‘Animals’ Movie, but Netflix Changed Course Two Weeks Before Release",
-      "link": "https://variety.com/2026/film/news/ben-affleck-netflix-ai-animals-interpositive-deal-1236981463/",
-      "source": "Variety",
-      "published": "2026-12-21T18:46:06Z",
-      "summary": "Ben Affleck has heralded his use of AI in his Netflix thriller movie “Animals” as “a good example” of how to ethically use AI in a film — but it apparently took a nearly $600 million deal to get the tech in the film. Affleck told the Atlantic’s Nick Thompson during a recent podcast interview that as attorneys […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/03/Ben-Affleck-Netflix.jpg"
     },
     {
       "title": "Ryōichi Ikegami Launches New Manga",
@@ -234,24 +360,6 @@
       "summary": "Ryo! debuts in summer 2027",
       "category": "anime",
       "image": ""
-    },
-    {
-      "title": "Robert Pattinson’s ‘Primetime’ Sets HBO Max Streaming Release Date",
-      "link": "https://variety.com/2026/film/news/primetime-hbo-max-release-date-streaming-robert-pattinson-1236930314/",
-      "source": "Variety",
-      "published": "2026-12-21T18:08:03Z",
-      "summary": "You see how this looks, right? “Primetime” will be available to stream on HBO Max starting Jan. 29. Directed by Lance Oppenheim, A24’s “Primetime” follows Robert Pattinson playing Chris Hansen in the rise and fall of NBC’s hit 2000s “Dateline” segment “To Catch a Predator.” The official logline reads, “In 2006, ‘To Catch a Predator’ […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/10/MCDPRIM_EC081.jpg"
-    },
-    {
-      "title": "‘Dungeon Crawler Carl’ Movie in the Works With Director Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
-      "link": "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/",
-      "source": "Variety",
-      "published": "2026-12-21T18:00:00Z",
-      "summary": "The dungeon is adding a few more levels: NBCUniversal is expanding its “Dungeon Crawler Carl” TV series adaptation into a franchise that spans TV and movies. In addition to the currently planned Peacock TV series from Seth MacFarlane’s Fuzzy Door, NBCU is developing a Universal theatrical film directed by Taika Waititi based on author Matt […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Dungeon-Crawler-Carl-movie-tv-series.jpg"
     },
     {
       "title": "Japan's Video Game Rankings, December 7-13",
@@ -281,24 +389,6 @@
       "image": ""
     },
     {
-      "title": "TikTok Star Courtney Michelle Sets ‘Literally Criminal’ Series at Digital Comedy Platform King Jester (EXCLUSIVE)",
-      "link": "https://variety.com/2026/tv/news/courtney-michelle-literally-criminal-series-king-jester-1236981297/",
-      "source": "Variety",
-      "published": "2026-12-21T16:02:33Z",
-      "summary": "Social media star and actor Courtney Michelle has set a short-form digital series, “Literally Criminal,” at the newly launched comedy platform King Jester. Created by Michelle (“Based on a True Story,” “Girlwind: LIVE”) and directed by three-time Emmy Award-winning director Jesse Edwards (“The Stolen Valley,” ESPN’s “Draft Academy,” National Geographic’s “Th…",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Courtney-Michelle-Headshot.jpg"
-    },
-    {
-      "title": "Hannah Stocking Stars in ‘Player’ Romantic-Revenge Microdrama, Premiering Exclusively on TikTok",
-      "link": "https://variety.com/2026/digital/news/hannah-stocking-player-microdrama-tiktok-trailer-1236978737/",
-      "source": "Variety",
-      "published": "2026-12-21T16:00:00Z",
-      "summary": "Actress and digital creator Hannah Stocking is headlining another short-form microdrama — coming exclusively to TikTok. Stocking stars in “Player” from Made By Us Studios, a scripted romantic revenge thriller. The series premieres Dec. 29 on TikTok and PineDrama, TikTok’s official microdrama app. “Player” tells a story of “love, betrayal, heartbreak and reve…",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Hannah-Stocking.jpeg"
-    },
-    {
       "title": "Magic Knight Rayearth Anime's 2nd Part Reveals Promo Video, Cast, Theme Songs by FictionJunction YUUKA, Polkadot Stingray",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/magic-knight-rayearth-anime-2nd-part-reveals-promo-video-cast-theme-songs-by-fictionjunction-yuuka-/.245068",
       "source": "Anime News Network",
@@ -317,24 +407,6 @@
       "image": ""
     },
     {
-      "title": "Dwayne Johnson Premieres ‘Jumanji: Open World’ in Hollywood, Sombr Performs in Philadelphia and More Celeb Red Carpet Photos: December 2026",
-      "link": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
-      "source": "Variety",
-      "published": "2026-12-21T15:00:10Z",
-      "summary": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day due to the storm that clobbered much of the area with rain and high winds. When the (dry) carpet was eventually rolled out, Zendaya, Timothée Chalamet, Anya Taylor-Joy and Florence […]",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Los-Angeles-Premiere-of-Sony-Pictures-Jumanji-Open-World-1000.jpg"
-    },
-    {
-      "title": "‘Jo Nesbø’s Detective Hole’ Renewed for Season 2 at Netflix (EXCLUSIVE)",
-      "link": "https://variety.com/2026/tv/global/jo-nesbo-detective-hole-season-2-netflix-1236981231/",
-      "source": "Variety",
-      "published": "2026-12-21T14:23:12Z",
-      "summary": "“Jo Nesbø’s Detective Hole,” Netflix’s grisly Norwegian detective show starring Tobias Santelmann, has been renewed for a second season. It will be based on Nesbø’s novel “The Redeemer.” The news was unveiled today at Egertorget Square in central Oslo, a location that has a key role in both the books and the new season, which […]",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/03/Detective_Hole-1.jpg"
-    },
-    {
       "title": "Sales of Gifted Webtoon Increase 27-Fold Following Live-Action Adaptation's Debut",
       "link": "https://www.animenewsnetwork.com/news/2026-12-21/sales-of-gifted-webtoon-increase-27-fold-following-live-action-adaptation-debut/.244965",
       "source": "Anime News Network",
@@ -342,15 +414,6 @@
       "summary": "Webtoon follows baseball coach who gains ability to see players' natural talents, limits to their potential after accident",
       "category": "anime",
       "image": ""
-    },
-    {
-      "title": "‘Obsession,’ ‘Digger’ and ‘Michael’ Lead Make-Up Artists and Hair Stylists Guild Nominations",
-      "link": "https://variety.com/2026/film/news/makeup-hairstylist-guild-nominations-2027-1236979104/",
-      "source": "Variety",
-      "published": "2026-12-21T14:00:00Z",
-      "summary": "Antoine Fuqua’s “Michael” led the 14th annual Makeup Artists & Hair Stylists Guild Award nominations. The Michael Jackson biopic landed three nominations, including best period and/or character hair styling, best special makeup prosthetics and best period and/or character makeup. “I Love Boosters,” “Stop! That! Train,” “Wicker,” “The Bride,” “Behemoth!” and…",
-      "category": "tv",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDDIGG-WB025-1000.jpg"
     },
     {
       "title": "Aniplus Launches AI Animation Production Committee With 15 Korean Companies",
@@ -565,33 +628,6 @@
       "source": "Anime News Network",
       "published": "2026-12-20T05:18:43Z",
       "summary": "Pre-registration is available now",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Dan Da Dan Reveals July 2027 Debut for Season 3, Anime Film Adapting 'Zuma Arc' Debuting in 2028",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-19/dan-da-dan-reveals-july-2027-debut-for-season-3-anime-film-adapting-zuma-arc-debuting-in-2028/.245004",
-      "source": "Anime News Network",
-      "published": "2026-12-20T04:43:55Z",
-      "summary": "Fuga Yamashiro returns to direct film, Tetsuya Wakano to direct new season of anime",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Mashle: Magic and Muscles Season 3 Announces Theme Song Artists in Video",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-19/mashle-magic-and-muscles-season-3-announces-theme-song-artists-in-video/.245022",
-      "source": "Anime News Network",
-      "published": "2026-12-20T04:15:00Z",
-      "summary": "Girls group HANA performs opening theme song, Pilaf Alien performs ending theme song",
-      "category": "anime",
-      "image": ""
-    },
-    {
-      "title": "Chainsaw Man Assassins Arc Anime Reveals Summer 2027 Debut, More Cast in Teaser Trailer",
-      "link": "https://www.animenewsnetwork.com/news/2026-12-19/chainsaw-man-assassins-arc-anime-reveals-summer-2027-debut-more-cast-in-teaser-trailer/.245035",
-      "source": "Anime News Network",
-      "published": "2026-12-20T04:09:20Z",
-      "summary": "Yūma Uchida, Ryōtarō Okiayu more join cast",
       "category": "anime",
       "image": ""
     }
