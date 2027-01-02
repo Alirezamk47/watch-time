@@ -1,6 +1,33 @@
 {
-  "updated_at": "2027-01-01T19:53:09Z",
+  "updated_at": "2027-01-02T06:20:16Z",
   "items": [
+    {
+      "title": "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
+      "link": "https://www.hollywoodreporter.com/tv/tv-news/watch-rose-parade-rose-bowl-game-2027-free-saturday-jan-2-1236788285/",
+      "source": "The Hollywood Reporter",
+      "published": "2027-01-02T04:27:53Z",
+      "summary": "For the first time since the inaugural 1890 parade and 1902 game, both events were postponed due to weather.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "The Most Anticipated Horror Movies of 2027",
+      "link": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/",
+      "source": "The Hollywood Reporter",
+      "published": "2027-01-01T23:00:16Z",
+      "summary": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "20 Best Movies New to Streaming in January: ‘Primetime,’ ‘Fjord,’ ‘Hope,’ ‘Buddy,’ ‘Frankenstein: The Reborn Cut’ and More",
+      "link": "https://variety.com/lists/best-movies-streaming-january-2027/",
+      "source": "Variety",
+      "published": "2027-01-01T22:10:00Z",
+      "summary": "The new year in streaming kicks off with a double dose of Robert Pattinson. What could be better? HBO Max will be the streaming home for “Primetime,” Pattinson’s buzzy A24 drama about “To Catch a Predator” host Chris Hansen. The movie was a box office hit in the fall with $65 million grossed at the […]",
+      "category": "movies",
+      "image": "https://variety.com/wp-content/uploads/2026/12/MCDFJOR-EC005-MCDPRIM-EC083-MCDHOPE-EC060-1000.jpg"
+    },
     {
       "title": "Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California",
       "link": "https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587/",
@@ -101,20 +128,20 @@
       "image": ""
     },
     {
-      "title": "The Great Authors We’ve Lost to Social Media",
-      "link": "https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417/",
-      "source": "The Hollywood Reporter",
-      "published": "2027-01-01T15:00:00Z",
-      "summary": "Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.",
-      "category": "movies",
-      "image": ""
-    },
-    {
       "title": "The Most Anticipated Movies of 2027",
       "link": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/",
       "source": "The Hollywood Reporter",
       "published": "2027-01-01T15:00:00Z",
       "summary": "Sequels, prequels, threequels and even some originals are coming up, with audiences expecting new ‘Lord of the Rings,' ‘The Mummy,' 'Star Wars' and Superman films.",
+      "category": "movies",
+      "image": ""
+    },
+    {
+      "title": "The Great Authors We’ve Lost to Social Media",
+      "link": "https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417/",
+      "source": "The Hollywood Reporter",
+      "published": "2027-01-01T15:00:00Z",
+      "summary": "Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.",
       "category": "movies",
       "image": ""
     },
@@ -218,15 +245,6 @@
       "image": ""
     },
     {
-      "title": "‘Pendulum’ Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick",
-      "link": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/",
-      "source": "The Hollywood Reporter",
-      "published": "2027-01-01T06:04:14Z",
-      "summary": "Darren Aronofsky produced the directorial debut of 'Black Swan' screenwriter Mark Heyman, which follows a grieving couple caught in a creepy spiritual retreat.",
-      "category": "movies",
-      "image": ""
-    },
-    {
       "title": "Dave Chappelle Makes Homophobic Joke About Andy Cohen’s Engagement During ‘New Year’s Eve Live’: ‘I Thought You Was a Wife!’",
       "link": "https://variety.com/2026/tv/news/dave-chappelle-homophobic-joke-andy-cohen-engagement-1236987354/",
       "source": "Variety",
@@ -234,15 +252,6 @@
       "summary": "Andy Cohen and Anderson Cooper were interviewing comedian Dave Chappelle during the Dec. 31 “New Year’s Eve Live” on CNN when the comedian hit a sour note while asking Cohen about his recent engagement. “Andy, I heard some fella took the knee and is about to marry you. Is that true, Andy?” Chappelle asked. “It’s […]",
       "category": "tv",
       "image": "https://variety.com/wp-content/uploads/2026/12/CNN-New-Years-Eve-Live-with-Anderson-Cooper-and-Andy-Cohen-11_46_30-pm-2026-12-31.jpg"
-    },
-    {
-      "title": "Alicia Keys to Return as Host of the 2027 Grammys",
-      "link": "https://www.hollywoodreporter.com/music/music-news/grammys-2027-host-alicia-keys-1236788483/",
-      "source": "The Hollywood Reporter",
-      "published": "2027-01-01T05:21:24Z",
-      "summary": "The 17-time Grammy winner emceed music's biggest night in 2019 and 2020.",
-      "category": "movies",
-      "image": ""
     },
     {
       "title": "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
@@ -255,7 +264,7 @@
     },
     {
       "title": "Ryan Seacrest Rings in 2027 on ‘Dick Clark’s New Year’s Rockin’ Eve’",
-      "link": "https://variety.com/2026/tv/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/",
+      "link": "https://variety.com/2026/music/news/ryan-seacrest-2027-dick-clarks-new-years-rockin-eve-1236987187/",
       "source": "Variety",
       "published": "2027-01-01T05:02:00Z",
       "summary": "A tuxedoed Ryan Seacrest once again counted down the seconds to the start of 2027 on ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest 2027” — alongside a packed roster of celebs, musical guests and more on the annual broadcast. Seacrest was joined by artist and actress Rita Ora, who served as co-host […]",
@@ -351,15 +360,6 @@
       "summary": "Jon Bernthal, Lupita Nyong’o, Elliot Page and Himesh Patel will attend the Palm Springs International Film Awards on Jan. 7 to receive the Ensemble Performance Award for Christopher Nolan’s “The Odyssey.” They will join previously announced cast members Matt Damon, John Leguizamo, Samantha Morton and casting director John Papsidera. Emily Blunt, who starred…",
       "category": "movies",
       "image": "https://variety.com/wp-content/uploads/2026/12/CT-K020-18_CROP.jpg"
-    },
-    {
-      "title": "Peter Walker, Marlboro Man and ‘Somerset’ Actor, Dies at 99",
-      "link": "https://variety.com/2026/film/people-news/peter-walker-dead-marlboro-man-actor-1236986749/",
-      "source": "Variety",
-      "published": "2026-12-31T19:40:45Z",
-      "summary": "Peter Walker, the actor and face of the 1950s “Marlboro Man” advertisement, died Dec. 12 at the West Haven VA Medical Center in Connecticut. He was 99. Walker’s niece, Susan Thomas Walker, confirmed his death to Variety. On the day of his death, she shared an Instagram post in tribute, with the caption: “Filled with […]",
-      "category": "movies",
-      "image": "https://variety.com/wp-content/uploads/2026/12/Uncle-Peter.jpg"
     },
     {
       "title": "Rock Band Unison Square Garden Returns From Hiatus With March Concerts",
